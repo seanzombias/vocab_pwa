@@ -1,0 +1,28 @@
+{
+  "title": "SAT, college aid hub probes possible cyberattack",
+  "url": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+  "pub_date": "2026-11-30",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — SAT, college aid hub probes possible cyberattack (2026-11-30)",
+  "body": "College Board , the nonprofit behind the SAT and other resources for college applicants, reported a possible AI-powered breach affecting users and paused its financial aid portal. The big picture: Growing cyber threats have targeted and exposed the vulnerabilities of universities and the college system, home to a trove of sensitive student data. Driving the news: The \"unauthorized activity\" involved the systems students use to create new accounts and to submit applications for aid, according to College Board. That allowed the actors to access basic account information for a slice of users and to initiate password resets, per the organization's security alert. Editor's note: This story will be updated.",
+  "vocab_count": 1,
+  "vocab": [
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The \"unauthorized activity\" involved the systems students use to create new acco",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The \"unauthorized activity\" involved the systems students use to create new accounts and to submit applications for aid, according to College Board. That allowed the actors to access basic account information for a slice of users and to ini",
+      "source": "Axios — SAT, college aid hub probes possible cyberattack (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-11-30T20:34:50+00:00"
+}

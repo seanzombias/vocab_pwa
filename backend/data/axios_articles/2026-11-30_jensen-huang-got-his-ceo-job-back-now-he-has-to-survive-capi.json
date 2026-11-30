@@ -1,0 +1,50 @@
+{
+  "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+  "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+  "pub_date": "2026-11-30",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Jensen Huang got his CEO job back. Now he has to survive Capitol Hill. (2026-11-30)",
+  "body": "Jensen Huang managed to bounce back as Nvidia's CEO, but his problems in Washington are just getting started. Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny this week over how the hardware at the center of the AI race ended up in the hands of America's top geopolitical rival. Driving the news: Huang, after repeated requests, agreed to a closed-door, transcribed interview Tuesday with the House Foreign Affairs, China Select and Intelligence committees. Nvidia General Counsel Tim Teter will appear Wednesday. Republican chairs Brian Mast, John Moolenaar and Rick Crawford say Huang's reinstatement doesn't \"erase the national security threats and questions that must be addressed.\" The interviews culminate in Thursday's public Senate Banking Committee hearing. Here are five things we're watching: 1. The national security implications of Huang's affairs: Lawmakers want to examine Huang's affair with Alice Huang, a one-time executive at Singapore-based Megaspeed. Alice Huang is suspected of being an intelligence asset for China, which the country has denied. Central to their inquiry is Megaspeed's alleged diversion of Nvidia chips to China and whether Huang's relationship or other behavior compromised the company's compliance with U.S. export controls. 2. Nvidia's safeguards against espionage: Lawmakers want details on Nvidia's internal security protocols against foreign espionage and its due diligence in preventing chip smuggling. Expect lawmakers to resurface Huang's characterization of being a China hawk as a \"badge of shame\" and \"unpatriotic,\" as well as how he downplayed chip smuggling that appears to have occurred for years. 3. Huang's relationship with Trump: Huang's reinstatement puts renewed scrutiny on his relationship with President Trump and Trump's financial ties to Nvidia. \"100% of his phone calls to me are at 10:30 at night — his time, not my time,\" Huang told reporters last year. Watch how willing Republicans are to challenge a CEO who enjoys Trump's backing. 4. The Commerce Department's role: Commerce's investigation into Megaspeed's suspected chip smuggling was abruptly transferred to the Justice Department late last year after Teter emailed government agents about the probe, The New York Times reported . Teter said Commerce Under Secretary Jeff Kessler authorized his outreach, alarming agents concerned about undue influence. Committee chairmen requested Kessler's appearance Wednesday and details on Megaspeed's export licenses and end-use checks. His appearance remains unconfirmed. Mast's unprecedented disclosure this month revealed that the Commerce Department approved more than 879,000 of 3.4 million requested AI chip sales to China, including sales to Pentagon-designated Chinese military companies Alibaba and Tencent. 5. Legislation to crack down on chip smuggling: Incoming Senate Banking Chair Elizabeth Warren (D-Mass.) has spent months challenging the administration's export approvals and probing Nvidia's compliance. She's co-sponsored bipartisan bills restricting chip exports to China that are under consideration for the must-pass, year-end defense package. The Nvidia scandals could give those efforts fresh momentum. Between the lines: While closed-door interviews will focus on investigative details, expect Thursday's public hearing to generate made-for-TV exchanges. The big picture: Huang's Hill grilling coincides with Nvidia's D.C. developers conference, launched last year amid deepening ties with Washington. Huang isn't on the schedule, and a source familiar said he's unlikely to appear. If last year's conference showcased Nvidia's influence in Washington, this year's underscores its strained relationship with the nation's capital.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny this week over how the hardware at the center of the AI race ended up in the hands of America's top geopolitical rival.",
+      "source": "Axios — Jensen Huang got his CEO job back. Now he has to survive Capitol Hill. (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Huang, after repeated requests, agreed to a closed-door, transcribed interview T",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Huang, after repeated requests, agreed to a closed-door, transcribed interview Tuesday with the House Foreign Affairs, China Select and Intelligence committees. Nvidia General Counsel Tim Teter will appear Wednesday. Republican chairs Brian",
+      "source": "Axios — Jensen Huang got his CEO job back. Now he has to survive Capitol Hill. (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: While closed-door interviews will focus on investigative details, expect Thursda",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: While closed-door interviews will focus on investigative details, expect Thursday's public hearing to generate made-for-TV exchanges. The big picture: Huang's Hill grilling coincides with Nvidia's D.C. developers conference, launched last y",
+      "source": "Axios — Jensen Huang got his CEO job back. Now he has to survive Capitol Hill. (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-11-30T20:34:50+00:00"
+}

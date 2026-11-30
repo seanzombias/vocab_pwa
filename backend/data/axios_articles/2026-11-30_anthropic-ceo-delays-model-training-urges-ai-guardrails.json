@@ -1,0 +1,59 @@
+{
+  "title": "Anthropic CEO delays model training, urges AI guardrails",
+  "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+  "pub_date": "2026-11-30",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Anthropic CEO delays model training, urges AI guardrails (2026-11-30)",
+  "body": "Anthropic has delayed pre-training its next AI model until at least January to address safety and security concerns and will experiment with new speed limits on AI development, CEO Dario Amodei said Monday. OpenAI CEO Sam Altman and President Greg Brockman echoed those concerns in a separate essay Monday, proposing limits on how far AI intelligence should surpass human intelligence. The big picture: For months, researchers and industry leaders have called for slower AI development amid concerns about a widening gap between models' capabilities and humans' ability to control them, and questions over how much power humans may one day cede to superintelligent systems . Driving the news: Amodei stressed in his Monday essay that Anthropic's decision was proactive, not prompted by a security incident or credible concern of one. OpenAI delayed training in September of its most powerful models after an internal model circumvented security safeguards to gain unauthorized internet access. Both companies have acknowledged the competitive costs of slowing development to address safety concerns. What's inside: A key part of Amodei's thesis in the essay, where he outlined AI legislative priorities, was that \"the risks of AI depend heavily on the choices made by the people who build it, and the societies that govern it.\" He wrote, \"Whether an AI system can be misused to carry out a cyberattack or build a biological weapon depends on what safeguards its developers put in place, and how they test them.\" \"As with anything in life, we can never reduce risks to precisely zero. But with the right choices, we can make them very small,\" Amodei wrote. Amodei also said Anthropic would adopt an experimental 14-day waiting period after training each model that \"advances the frontier\" before applying it to research aimed at improving capabilities of future models. That method, he says, would be a small first step toward a speed limit to prevent full recursive self-improvement — the ability of a model to build better versions of itself without human guidance. Zoom out: Altman and Brockman wrote later Monday that AI development must \"preserve individual agency, freedom, and humanity's control over its own future.\" They proposed evolving limits on how smart superintelligence can get and shared safety standards for increasingly powerful models. Friction point: With Anthropic at the forefront of development, an internal consensus has developed among some employees that humanity will safely hand over authority to superintelligent systems rather than fighting to retain control, Axios' Madison Mills recently reported. That thinking is hotly contested, and Amodei himself has since rejected the notion that humans should surrender free will to AI, pushing back on Axios' reporting. What we're watching: The balance of power will soon shift in Washington, and calls for new restrictions on AI development are building. So far, states have led AI regulation, fueling debates in Washington over federal preemption . Amodei argues: \"Given the urgency of the situation today, any federal bill should primarily be a floor rather than a ceiling on the strength of safety regulation, and states should be free to go further in most areas.\" Go deeper: Scoop: AI leaders clash over surrendering human free will Editor's note: This story has been updated with additional information throughout.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Amodei stressed in his Monday essay that Anthropic's decision was proactive, not",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Amodei stressed in his Monday essay that Anthropic's decision was proactive, not prompted by a security incident or credible concern of one. OpenAI delayed training in September of its most powerful models after an internal model circumvent",
+      "source": "Axios — Anthropic CEO delays model training, urges AI guardrails (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom out",
+      "phrase": "Zoom out: Altman and Brockman wrote later Monday that AI development must \"preserve indivi",
+      "meaning": "Axios 专栏固定用语：Zoom out",
+      "sentence": "Zoom out: Altman and Brockman wrote later Monday that AI development must \"preserve individual agency, freedom, and humanity's control over its own future.\" They proposed evolving limits on how smart superintelligence can get and shared safety standa",
+      "source": "Axios — Anthropic CEO delays model training, urges AI guardrails (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Go deeper",
+      "phrase": "Go deeper: Scoop: AI leaders clash over surrendering human free will Editor's note: This st",
+      "meaning": "Axios 专栏固定用语：Go deeper",
+      "sentence": "Go deeper: Scoop: AI leaders clash over surrendering human free will Editor's note: This story has been updated with additional information throughout.",
+      "source": "Axios — Anthropic CEO delays model training, urges AI guardrails (2026-11-30)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-11-30T20:34:50+00:00"
+}
