@@ -1,0 +1,39 @@
+{
+  "title": "Nvidia enters its new era of distraction",
+  "url": "https://www.axios.com/2026/12/01/nvidia-distraction-jensen-huang-testifies-gtc",
+  "pub_date": "2026-12-01",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Nvidia enters its new era of distraction (2026-12-01)",
+  "body": "He was the elephant not in the room. Nvidia held its popular GTC conference in Washington, D.C., on Tuesday. At the same time, its superstar CEO was getting grilled a few blocks away on Capitol Hill over the scandal that may have compromised American national security. State of play: To say Nvidia ignored the scandal at GTC would be an understatement. In fact, if Jensen Huang 's name was even mentioned on stage, I didn't catch it, though his absence turned even the most innocuous remarks into eye-openers. \"What else do we have going on here in Washington, D.C.?\" Nvidia director of policy marketing Brian Wesolowski said unironically during one session. It fell to Nvidia VP of enterprise computing Justin Boitano to break the ice toward the end of the day when he was joined on stage by CrowdStrike CEO George Kurtz. \"Of course I'm the guy who had to bring a CEO in a leather jacket,\" Boitano quipped in a coy reference to Huang's patented black leather jacket. Inside the room: Without Huang at the helm of the conference, it came across as more of a marketing platform for Nvidia's technology. That's what it's always been — but when Huang was here, it had the celebratory aura of Steve Jobs announcing new Apple products. This time it was vastly more subdued and lacking a showman's pizzazz. \"Where's Jensen at?\" someone sitting behind me muttered. \"He's already done at Congress. He could be here.\" Huang was busy testifying in the House, where he said that he didn't know Alice Huang was a suspected Chinese spy when he was having an affair with her, according to his prepared remarks . He testified that \"Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China\" and that Alice Huang's company Megaspeed \"did not divert chips to China, to the best of my knowledge.\" The big picture: Huang's absence at Nvidia's signature conference illustrated how the company has entered a new era. Its CEO will need to spend considerable time navigating political turmoil while trying to keep the company's technology on track amid intense competition. Between the lines: To do so, he'll have to lean heavily on executives like Ian Buck, the hyperscaler tech leader who was among the top two prediction market favorites to become the next Nvidia CEO when Huang was ousted. With Huang unavailable, the company had a chance to let Buck deliver the keynote that its CEO was supposed to give — and it passed. Instead, Buck delivered a rather technical overview of Nvidia's technology, including its new AI computing system designed in partnership with SpaceX for orbital data centers. The bottom line: Nvidia has entered a new era with its hype man distracted.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: To do so, he'll have to lean heavily on executives like Ian Buck, the hyperscale",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: To do so, he'll have to lean heavily on executives like Ian Buck, the hyperscaler tech leader who was among the top two prediction market favorites to become the next Nvidia CEO when Huang was ousted. With Huang unavailable, the company had",
+      "source": "Axios — Nvidia enters its new era of distraction (2026-12-01)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Nvidia has entered a new era with its hype man distracted",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Nvidia has entered a new era with its hype man distracted.",
+      "source": "Axios — Nvidia enters its new era of distraction (2026-12-01)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-02T05:06:34+00:00"
+}
