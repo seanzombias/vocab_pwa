@@ -1,0 +1,85 @@
+{
+  "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+  "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+  "pub_date": "2026-12-06",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+  "body": "A chaotic but increasingly familiar pattern is emerging around some of the biggest breakthroughs in artificial intelligence: Rumors circulate about a forthcoming AI announcement with potentially catastrophic security implications. Tech executives and social media users (inadvertently) fan fears about the end of the digital world as we know it. Days later, companies and government officials scramble to quell the panic and explain why the actual discovery isn't nearly as dire as many feared. Why it matters: The cycle is now rattling financial markets, complicating the Trump administration's efforts to project economic stability and risking a \"cry-wolf\" effect at a time when AI poses very real threats to the world's digital infrastructure. Driving the news: The global cryptocurrency market has been hammered, losing about $200 billion in value over a 24-hour period earlier last week. The swirl of encryption panic has routed bitcoin, which has fallen more than 40% since Sept. 4, its second-worst three-month decline in the last five years. President Trump has long taken a keen interest in market signals as important indicators of public sentiment. His administration has built close ties with major cryptocurrency players, and his family has a variety of investments tied to digital currencies. The meltdown is one he and administration officials will continue to watch closely. Zoom in: OpenAI and Anthropic issued a joint statement Saturday morning stressing that the weaknesses their models found in some cryptographic standards \"aren't an immediate threat to the public.\" Jay Clayton, the director of national intelligence and acting national cyber director, said in a statement the same day that the administration has \"led an unprecedented coordination effort with these companies and appreciates the collaborative engagement that has occurred.\" Yes, but: By then, much of the damage had already been done. In the absence of details from frontier AI companies about their precise findings, prominent tech executives and influencers had filled the information vacuum with their own alarming interpretations. Case in point: Cloudflare CEO Matthew Prince published a series of posts on X Wednesday night calling the findings a \"big deal\" after being briefed. In a since-deleted post, he also suggested that the findings were worse than breaking RSA-2048 encryption — fueling speculation that much of modern encryption was at risk. Elon Musk , Martin Shkreli and other prominent figures also amplified fears about the findings, although Musk also later sought to calm markets. Threat level: The danger now is that the next warning could be every bit as dire as it sounds — and fewer people will be inclined to believe it. The big picture: Last week's encryption scare is the latest in a string of episodes in which uncertainty about AI's hacking capabilities has fueled fears about the safety of the world's digital systems. The discovery of bugs in a widely used open-source scripting language called PHP sparked a Y2K-esque panic in October about the internet going dark. The flaws turned out to be much harder for hackers to exploit than early warnings suggested. After a series of tech outages last month, an information vacuum about what caused them gave foreign bots an opening to amplify conspiracy theories floating around social media, as Axios reported . What they're saying: \"Imagine doing this about, say, a natural disaster,\" Zack Korman, CEO and co-founder of AI agent security startup Embroidery, told Axios. \"The U.S. government says one thing, then someone who works with the government says another: It'd be chaos.\" What to watch: The Trump administration is reshuffling its cyber leadership team just as the need for clear government messaging about AI-driven security threats is growing. Trump's pick for the next national cyber director, Pentagon CIO Kirsten Davies, has her nomination hearing on Thursday. The bottom line: The latest scares aren't a reason to panic about the world shutting down — but they are a reason to start preparing . Go deeper : The long road to replace the world's encryption",
+  "vocab_count": 5,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The cycle is now rattling financial markets, complicating the Trump administrati",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The cycle is now rattling financial markets, complicating the Trump administration's efforts to project economic stability and risking a \"cry-wolf\" effect at a time when AI poses very real threats to the world's digital infrastructure.",
+      "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The global cryptocurrency market has been hammered, losing about $200 billion in",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The global cryptocurrency market has been hammered, losing about $200 billion in value over a 24-hour period earlier last week. The swirl of encryption panic has routed bitcoin, which has fallen more than 40% since Sept. 4, its second-worst",
+      "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: OpenAI and Anthropic issued a joint statement Saturday morning stressing that th",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: OpenAI and Anthropic issued a joint statement Saturday morning stressing that the weaknesses their models found in some cryptographic standards \"aren't an immediate threat to the public.\" Jay Clayton, the director of national intelligence a",
+      "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Imagine doing this about, say, a natural disaster,\" Zack Korman, CEO and co-fou",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Imagine doing this about, say, a natural disaster,\" Zack Korman, CEO and co-founder of AI agent security startup Embroidery, told Axios. \"The U.S. government says one thing, then someone who works with the government says another: It'd be ",
+      "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: The latest scares aren't a reason to panic about the world shutting down — but t",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: The latest scares aren't a reason to panic about the world shutting down — but they are a reason to start preparing . Go deeper : The long road to replace the world's encryption",
+      "source": "Axios — AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout (2026-12-06)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-06T16:39:33+00:00"
+}
