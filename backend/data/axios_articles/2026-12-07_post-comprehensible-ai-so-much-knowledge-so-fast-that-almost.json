@@ -1,0 +1,33 @@
+{
+  "title": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
+  "url": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption",
+  "pub_date": "2026-12-07",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it (2026-12-07)",
+  "body": "AI is advancing in fields so specialized that almost nobody can understand the progress and implications. I call this Post-Comprehensible AI. It's an accelerant of \" Post-Processable Velocity ,\" the phenomenon of everything moving too fast to absorb. Now we can neither keep pace with advanced AI nor understand it. Why it matters: We're not nearing this point of Post-Comprehensible AI. We're there, as you witnessed this past week with encryption confusion . You basically have fewer than a thousand people in the world building truly frontier AI that can solve mathematical and scientific problems only tens of thousands in the world truly comprehend. That makes us increasingly dependent on a small circle of AI insiders to tell us what's possible, what's a threat and what's coming next. 👀 Case in point: On Nov. 20, an Anthropic mathematician used Claude to prove the Riemann hypothesis , the most famous unsolved math problem for 167 years. The proof runs a mind-bending 17 million lines of code. Machines verified it in a day. No human, including the man who produced it, fully grasps how it works. That could take years. What's next: Meta's chief AI officer Alexandr Wang warned this is merely the dawn of post-comprehension. \"It is hard to overstate the magnitude of discovery that we have just witnessed — completed with the help of an alien mind that we don't understand,\" Wang wrote on X . \"Nearly every field could be accelerated at a pace beyond what humans can understand or monitor.\" New big ideas and businesses will often combine domains: math + AI, AI + biology, quantum + materials. If only thousands understand one field and thousands understand another, the people fluent in both may literally number in the dozens or hundreds. Anthropic co-founder Jack Clark argues that in a world where invention outruns our comprehension, you might need an entirely new field simply to explain things. He calls it \"Machine Hermeneutics.\" The job: interpret and explain science done by machines. This isn't some far-off problem. Look at the areas where AI is already making breakthroughs only a few can truly grasp: 🧮 Mathematics: AI is solving proofs so advanced that only a sliver of professional mathematicians can check the work, much less do it. 🦾 AI research: This is the Recursive Self-Improvement (RSI) you read about, where the best of the best AI researchers train AI to train itself. There are fewer than a thousand researchers operating at this level, which is why some get offers of up to a billion dollars just to build inside the big AI companies. ✨ Chip design: AI is helping design the chips that power it, arranging billions of transistors in ways even veteran engineers struggle to explain. Nvidia is deemed too big to fail, even after Jensen Huang's fall and resurrection , because it's the only company mass-producing the best ones. 🧬 Protein design: AI can predict the shape of almost any protein — and design new ones that don't exist in nature. These proteins are the starting point for new drugs. 🚀 Quantum: Quantum computers run on physics so strange that even physicists struggle to comprehend it. Most believe only AI smarter than us can. ⚛️ Physics: AI is steering fusion reactors and inventing new materials — tackling problems with too many variables for any human mind to process. 📈 If you're a CEO or on a CEO's team: Ask to join Jim's weekly Axios CEO newsletter.",
+  "vocab_count": 1,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: We're not nearing this point of Post-Comprehensible AI. We're there, as you witn",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: We're not nearing this point of Post-Comprehensible AI. We're there, as you witnessed this past week with encryption confusion . You basically have fewer than a thousand people in the world building truly frontier AI that can solve mathemat",
+      "source": "Axios — Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it (2026-12-07)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-07T21:05:56+00:00"
+}
