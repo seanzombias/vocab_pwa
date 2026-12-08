@@ -1,0 +1,39 @@
+{
+  "title": "NSA says it's collaborating with AI labs against foreign threats",
+  "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
+  "pub_date": "2026-12-08",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — NSA says it's collaborating with AI labs against foreign threats (2026-12-08)",
+  "body": "The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign intelligence threats that \"are actively targeting their models, research, and people.\" Why it matters: In a mad dash for technology supremacy, the U.S. industry faces both cyber and human threats from abroad, recently underscored by the scandal involving Nvidia CEO Jensen Huang and a suspected Chinese spy. Driving the news: \" The NSA is not slowing down advances in technology, contrary to reports,\" the agency said in a statement provided to Axios. \"Rather, the NSA is collaborating with the labs to ensure we can collectively defend against that threat while simultaneously advancing research that improves national security,\" the statement continued. \"These companies are building the most consequential technology of this era; our collaboration ensures that the technology American companies are building stays secure and can be developed at full speed with confidence.\" Editor's note: This is a breaking news story and will be updated.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: In a mad dash for technology supremacy, the U.S. industry faces both cyber and h",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: In a mad dash for technology supremacy, the U.S. industry faces both cyber and human threats from abroad, recently underscored by the scandal involving Nvidia CEO Jensen Huang and a suspected Chinese spy.",
+      "source": "Axios — NSA says it's collaborating with AI labs against foreign threats (2026-12-08)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: \" The NSA is not slowing down advances in technology, contrary to reports,\" the",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: \" The NSA is not slowing down advances in technology, contrary to reports,\" the agency said in a statement provided to Axios. \"Rather, the NSA is collaborating with the labs to ensure we can collectively defend against that threat while sim",
+      "source": "Axios — NSA says it's collaborating with AI labs against foreign threats (2026-12-08)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-08T19:51:04+00:00"
+}
