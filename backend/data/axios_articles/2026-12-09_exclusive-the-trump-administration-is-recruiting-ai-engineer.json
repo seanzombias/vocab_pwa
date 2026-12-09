@@ -1,0 +1,50 @@
+{
+  "title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+  "url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+  "pub_date": "2026-12-09",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Exclusive: The Trump administration is recruiting AI engineers to defend federal systems (2026-12-09)",
+  "body": "The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems, according to an announcement shared first with Axios. Why it matters: The job postings come as AI-fueled cyberattacks on critical infrastructure ramp up. Driving the news: The Office of Personnel Management is recruiting engineers through its U.S. Tech Force initiative to evaluate vulnerabilities across government systems and develop a new generation of AI-enabled cybersecurity protections. The administration is seeking candidates with experience assessing existing cyber defenses and designing and implementing new protections. What they're saying: \"Millions of Americans rely on federal services to work when they need them. Protecting those services requires engineers who understand how best to implement leading SI technologies to stay well ahead of our adversaries,\" OPM Director Scott Kupor said in a statement. The big picture: The recruitment effort underscores the administration's ambitions to make the federal government a beneficiary of AI capabilities, particularly when it comes to national security. What we're watching: Kupor has set a goal of recruiting 1,000 people from the tech sector by year's end. The ambitious hiring push comes as the federal government grapples with a shortage of technical expertise and struggles to compete with the private sector for engineering talent.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The job postings come as AI-fueled cyberattacks on critical infrastructure ramp",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The job postings come as AI-fueled cyberattacks on critical infrastructure ramp up.",
+      "source": "Axios — Exclusive: The Trump administration is recruiting AI engineers to defend federal systems (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The Office of Personnel Management is recruiting engineers through its U.S. Tech",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The Office of Personnel Management is recruiting engineers through its U.S. Tech Force initiative to evaluate vulnerabilities across government systems and develop a new generation of AI-enabled cybersecurity protections. The administration",
+      "source": "Axios — Exclusive: The Trump administration is recruiting AI engineers to defend federal systems (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Millions of Americans rely on federal services to work when they need them. Pro",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Millions of Americans rely on federal services to work when they need them. Protecting those services requires engineers who understand how best to implement leading SI technologies to stay well ahead of our adversaries,\" OPM Director Scot",
+      "source": "Axios — Exclusive: The Trump administration is recruiting AI engineers to defend federal systems (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-09T22:51:14+00:00"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+  "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+  "pub_date": "2026-12-09",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Nvidia's premature victory lap: 5 revelations since Huang's reinstatement (2026-12-09)",
+  "body": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointed to a scandal still in its infancy. Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang posed no national security risk, following what he called a \"very thorough investigation.\" 1. The criminal conspiracy: For the first time, a federal indictment unsealed Tuesday explicitly implicated Megaspeed, the Singapore-based Nvidia customer formerly run by Huang's mistress Alice Huang, in the smuggling of advanced AI chips to China. Megaspeed secured preferential access to Nvidia's chips by identifying Chinese tech giant Alibaba — a military-linked company that subsequently received smuggled servers — as its anchor customer. The man accused of financing Megaspeed's chip purchases and coordinating shipments to China, Shuwei \"Sam\" Shao, owns a Chinese electronics company with ties to the country's radar and missile industry. Prosecutors allege the smuggling operation continued even after Nvidia placed Megaspeed on a no-sell list in June 2025. 2. The intelligence investigation: Alice Huang was one of multiple Megaspeed executives in contact with China's Ministry of State Security (MSS), the New York Times reported Tuesday. U.S. officials suspect some of those executives may have been Chinese intelligence assets, including Alice Huang's business partner, whom she often introduced as her husband. U.S. intelligence analysts are now examining whether Megaspeed was established specifically to procure advanced American chips for Chinese companies, though they've found no evidence it was created by MSS. Data: Financial Modeling Prep . Chart: Axios Visuals 3. Huang's credibility: Three days of congressional scrutiny last week exposed significant gaps and inconsistencies in Huang's account of the scandal, including in testimony from Nvidia's own general counsel . Over 11 hours of closed-door questioning, Huang said \"I don't recall\" or \"I don't know\" a combined 260 times. He acknowledged routinely deleting messages and leaving Alice Huang alone with his personal electronic devices in China. Huang admitted their affair continued for months after Nvidia blacklisted Megaspeed, and that he never disclosed the relationship to the U.S. government despite holding a security clearance. As recently as Thursday, Huang told senators he did not believe Megaspeed was diverting chips to China — precisely what federal prosecutors alleged five days later. 4. The administration's role: The congressional investigation has increasingly focused on the Commerce Department officials entrusted with enforcing U.S. export controls. Nvidia general counsel Tim Teter testified that the agency's top export-control official, Jeffrey Kessler, shared proposed rules for the sale of powerful AI chips to China with Nvidia, which in turn solicited feedback from Chinese tech giants. House Foreign Affairs Chair Brian Mast (R-Fla.) accused Kessler of helping Nvidia circumvent export controls. The GOP-led Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he fails to testify Dec. 17. 5. The financial fallout: Nvidia disclosed Friday that it would be unable to file its quarterly financial report on time, acknowledging serious failures in corporate governance and internal controls. Nvidia determined that senior management had failed to establish an appropriate culture of ethics and compliance, and warned investors against relying on previous assessments of its financial reporting controls. The company also disclosed that it was reviewing shipments of restricted technology in Taiwan for potential export-control violations. The big picture: The Justice Department maintains it has no evidence Huang committed a crime. Huang himself testified last week that he'd never been questioned by federal investigators about the Megaspeed affair. Between the lines: The campaign to reinstate Huang was built in part on the notion that he was the victim of a \"deep state\" operation, fueled by anonymous leaks to a hostile press. Yet some of the most consequential allegations are now on the record from Trump's own administration. On Saturday, CIA Director John Ratcliffe publicly acknowledged the national security concerns surrounding Alice Huang. On Tuesday, the Justice Department named Megaspeed in a chip-smuggling operation. Trump secured Huang's return to Nvidia, but his administration has yet to restore Huang's security clearance. Energy Secretary Chris Wright said Friday there were \"no plans\" to do so.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstat",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointed to a scandal still in its infancy.",
+      "source": "Axios — Nvidia's premature victory lap: 5 revelations since Huang's reinstatement (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang pose",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Consider what's come to light since Trump assured Nvidia's board that Huang posed no national security risk, following what he called a \"very thorough investigation.\" 1. The criminal conspiracy: For the first time, a federal indictment unse",
+      "source": "Axios — Nvidia's premature victory lap: 5 revelations since Huang's reinstatement (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: The campaign to reinstate Huang was built in part on the notion that he was the",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: The campaign to reinstate Huang was built in part on the notion that he was the victim of a \"deep state\" operation, fueled by anonymous leaks to a hostile press. Yet some of the most consequential allegations are now on the record from Trum",
+      "source": "Axios — Nvidia's premature victory lap: 5 revelations since Huang's reinstatement (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-09T22:51:14+00:00"
+}

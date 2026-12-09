@@ -1,0 +1,72 @@
+{
+  "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
+  "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+  "pub_date": "2026-12-09",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future (2026-12-09)",
+  "body": "Living in San Francisco these days can feel like living a few years ahead of the rest of the country — experiencing both the wonderment of what AI is making possible and the dread of what it might take away. Increasingly, those two emotions reside in the very same people. Why it matters: The epicenter of the AI boom offers a glimpse of the technological changes ahead for the rest of the world and also the economic, social and emotional upheaval coming with them. In offices, cafes and conferences, discussions toggle from amazement over AI agent swarms, scientific breakthroughs and generational wealth to angst and despair. AI engineers, researchers and scientists ruefully discuss building their own replacements, with many viewing a white-collar jobs apocalypse as inevitable. Driving the news: Microsoft AI chief Mustafa Suleyman told me Monday he was blown away by a recent visit to Y Combinator's Demo Day, where two- to five-person teams are building multibillion-dollar businesses in months. \"As a builder, I am inspired by that,\" Suleyman said in a brief interview on the sidelines of Fortune's Brainstorm AI conference. \"But I think on the flip side, I think that there is a lot of uncertainty, and that is breeding anxiety, and people are maybe a little bit AI burned out.\" Even his longtime friends at top AI companies are getting exhausted, he said. The big picture: What's striking about the conversations I'm having is how much the debate has shifted. Just a few years ago, much of the discussion centered on whether AI could live up to the hype. Increasingly, it's about whether society can handle the consequences if it does. At last week's Axios AI+ Summit in San Francisco , OpenAI CFO Sarah Friar said it's jarring to visit New York and encounter skepticism about AI's economic value that's rarely seen here. Blackstone executive Jas Khaira, meanwhile, predicted that 2027 would see the rise of AI-native businesses that rely on far fewer people, with swarms of AI agents doing much of the back-office and middle-management work that has characterized American white-collar employment for decades. Even optimism comes with a catch: Idealab founder Bill Gross offered a vision for young people facing a shrinking pool of entry-level jobs: AI could help them start \"entry-level companies\" instead. Two distinct sets of concerns have emerged in my conversations: what happens if we get AI wrong — and what happens even if we get it right. The former includes everything from devastating cyberattacks and AI-enabled bioweapons to the prospect of humans losing control of machines smarter than themselves. But even if we manage to build powerful AI systems that are safe and aligned with human values, we still face the prospect of massive job disruption, potentially greater wealth inequality and a fundamental shift in how humans derive their sense of purpose. A company that can generate millions of dollars in revenue with five employees is a remarkable achievement for its founders. It's a less comforting prospect for the hundreds of people working at a company it might displace. Between the lines : The duality is even apparent in announcements about job departures. Some — such as Google's Jeff Dean and OpenAI's Kevin Weil — say they're leaving because of what's possible to build. Others leave due to fears of a coming catastrophe, such as Gavin Weinberg, who joined Anthropic in February but left in September. \"The power to get humanity out of this race lies outside any company building superintelligence,\" Weinberg wrote on X Monday as he announced he has joined Encode , an organization pushing AI guardrails. Zoom in: Perhaps no one better embodies the competing emotions than Bill Gates, who spoke to me about both the extraordinary potential of AI to improve global health and his growing alarm about the technology's dangers. Gates estimates that AI has increased his chances of successfully eradicating malaria fivefold. Yet he also described a lengthy conversation with Claude in which he (and the AI) struggled to identify enough professions that society might meaningfully reserve for humans . Even Gates isn't immune to the potential loss of purpose. He imagined an AI telling him: \"You've been ineptly trying to eradicate malaria, and I'd rather have you ineptly playing pickleball.\" Achieving one of his life's greatest ambitions could mean losing one of his greatest sources of purpose. I've interviewed Gates more often than any other tech executive, and I've never seen him so worried about the consequences of a new technology. \"It is so unheard of for me to say that innovation should be slowed down,\" Gates said. \"That is the exact opposite of everything I've ever stood for.\" Ina's thought bubble: Living through successive San Francisco tech booms has given me mostly skepticism of the notion that extraordinary wealth creation automatically yields broadly shared prosperity. If we haven't figured out how to equitably distribute the abundance we have today, why are we so confident we'll do a better job in a world where human labor is worth considerably less? And even if we get that right, there's the question of how people will find purpose in such a world. The bottom line: San Francisco is grappling with familiar tech-boom tensions and the unfamiliar prospect of a technology that could fundamentally change what it means to work and live.",
+  "vocab_count": 4,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The epicenter of the AI boom offers a glimpse of the technological changes ahead",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The epicenter of the AI boom offers a glimpse of the technological changes ahead for the rest of the world and also the economic, social and emotional upheaval coming with them. In offices, cafes and conferences, discussions toggle from ama",
+      "source": "Axios — Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Microsoft AI chief Mustafa Suleyman told me Monday he was blown away by a recent",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Microsoft AI chief Mustafa Suleyman told me Monday he was blown away by a recent visit to Y Combinator's Demo Day, where two- to five-person teams are building multibillion-dollar businesses in months. \"As a builder, I am inspired by that,\"",
+      "source": "Axios — Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Perhaps no one better embodies the competing emotions than Bill Gates, who spoke",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Perhaps no one better embodies the competing emotions than Bill Gates, who spoke to me about both the extraordinary potential of AI to improve global health and his growing alarm about the technology's dangers. Gates estimates that AI has i",
+      "source": "Axios — Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: San Francisco is grappling with familiar tech-boom tensions and the unfamiliar p",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: San Francisco is grappling with familiar tech-boom tensions and the unfamiliar prospect of a technology that could fundamentally change what it means to work and live.",
+      "source": "Axios — Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future (2026-12-09)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-09T22:51:14+00:00"
+}
