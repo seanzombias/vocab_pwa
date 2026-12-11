@@ -1,0 +1,39 @@
+{
+  "title": "States report payroll disruptions amid cyber threat avalanche",
+  "url": "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident",
+  "pub_date": "2026-12-10",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — States report payroll disruptions amid cyber threat avalanche (2026-12-10)",
+  "body": "Officials in multiple states are warning that employee payroll services could be disrupted after a vendor identified suspicious activity on its services. The big picture: It comes amid a string of suspected AI-fueled cyber threats targeting state unemployment insurance websites, as reported by The Associated Press. AI-enabled hacking is changing the cybercrime game — and causing real economic impacts. Driving the news: Officials in Illinois , Iowa , Arizona and Colorado have noted possible delays or disruptions in government employee paychecks or vendor payments after technology vendor CGI took services offline. What they're saying: \"Our top priority is minimizing the impact of this system outage on our hardworking state employees and the vendors who serve Illinois,\" Illinois Comptroller Susana Mendoza said in a statement. \"We deeply understand the real-world stress and frustration this delay puts on families and businesses,\" she added, noting that as soon as the service is back online, her office would \"work around the clock to push those delayed payrolls and payments out the door first.\" State of play: Per Mendoza's release, CGI said it detected indications that an \"unauthorized actor was attempting to gain access to Advantage databases,\" but there was no evidence client data was taken. Editor's note: This is a breaking news story and will be updated.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Officials in Illinois , Iowa , Arizona and Colorado have noted possible delays o",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Officials in Illinois , Iowa , Arizona and Colorado have noted possible delays or disruptions in government employee paychecks or vendor payments after technology vendor CGI took services offline.",
+      "source": "Axios — States report payroll disruptions amid cyber threat avalanche (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Our top priority is minimizing the impact of this system outage on our hardwork",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Our top priority is minimizing the impact of this system outage on our hardworking state employees and the vendors who serve Illinois,\" Illinois Comptroller Susana Mendoza said in a statement. \"We deeply understand the real-world stress an",
+      "source": "Axios — States report payroll disruptions amid cyber threat avalanche (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-11T00:47:30+00:00"
+}

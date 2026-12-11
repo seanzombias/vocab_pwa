@@ -1,0 +1,94 @@
+{
+  "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+  "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+  "pub_date": "2026-12-10",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+  "body": "CEO Jensen Huang said Nvidia plans to retain ownership of and track its newest AI systems supplied to regional cloud providers moving forward, according to his prepared opening statement for a closed-door, classified congressional hearing Thursday. Why it matters: The proposed overhaul would mean that Nvidia could keep track of its most powerful systems to combat the diversion of its chips to China. Driving the news: Huang testified before the House Permanent Select Committee on Intelligence Thursday, marking his third appearance on Capitol Hill in ten days. Huang's return to Washington puts him in the crosshairs of House members who haven't been able to press him about contradictory statements made by Nvidia general counsel Tim Teter. Huang's appearance also comes two days after the Justice Department charged another Chinese executive with helping Megaspeed divert chips to China. Zoom out: Instead of selling its AI chips to makers of computer equipment, Nvidia would effectively lease \"complete, integrated computer systems and retain ownership of them for their entire useful life,\" Huang's statement said. Regional cloud providers are overseas data center operators. What they're saying: \"For regional cloud providers, we plan to adopt an end-to-end compliance business model for delivering NVIDIA AI infrastructure,\" Huang said in a preview of his remarks reviewed by Axios. Zoom in: Huang said the framework would include periodic physical inspections and fleet intelligence to verify the location of every system. It would also require providers to disclose end users to Nvidia and obtain any required U.S. Department of Commerce licenses before providing access. Nvidia will also share relevant intelligence with the U.S. government to help crack down on unauthorized end use. Between the lines: Huang said that if this tracking model had already been in place, it would've addressed concerns about Megaspeed before the Singapore-based company allegedly diverted its chips to China. \"A cloud provider cannot resell systems it does not own,\" Huang said. Zoom out: Huang's opening statement went significantly further than his previous congressional testimony. The last time he was on the Hill, he repeatedly said he did not believe Alice Huang, a former Megaspeed executive, was a Chinese intelligence asset or that Nvidia's chips had been diverted to China. Go deeper: Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+  "vocab_count": 7,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The proposed overhaul would mean that Nvidia could keep track of its most powerf",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The proposed overhaul would mean that Nvidia could keep track of its most powerful systems to combat the diversion of its chips to China.",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Huang testified before the House Permanent Select Committee on Intelligence Thur",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Huang testified before the House Permanent Select Committee on Intelligence Thursday, marking his third appearance on Capitol Hill in ten days. Huang's return to Washington puts him in the crosshairs of House members who haven't been able t",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom out",
+      "phrase": "Zoom out: Instead of selling its AI chips to makers of computer equipment, Nvidia would ef",
+      "meaning": "Axios 专栏固定用语：Zoom out",
+      "sentence": "Zoom out: Instead of selling its AI chips to makers of computer equipment, Nvidia would effectively lease \"complete, integrated computer systems and retain ownership of them for their entire useful life,\" Huang's statement said. Regional cloud provid",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Huang said the framework would include periodic physical inspections and fleet i",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Huang said the framework would include periodic physical inspections and fleet intelligence to verify the location of every system. It would also require providers to disclose end users to Nvidia and obtain any required U.S. Department of C",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: Huang said that if this tracking model had already been in place, it would've ad",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: Huang said that if this tracking model had already been in place, it would've addressed concerns about Megaspeed before the Singapore-based company allegedly diverted its chips to China. \"A cloud provider cannot resell systems it does not o",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"For regional cloud providers, we plan to adopt an end-to-end compliance busines",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"For regional cloud providers, we plan to adopt an end-to-end compliance business model for delivering NVIDIA AI infrastructure,\" Huang said in a preview of his remarks reviewed by Axios.",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Go deeper",
+      "phrase": "Go deeper: Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "meaning": "Axios 专栏固定用语：Go deeper",
+      "sentence": "Go deeper: Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+      "source": "Axios — Jensen Huang unveils sweeping plan to combat Nvidia chip diversion (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-11T00:47:30+00:00"
+}

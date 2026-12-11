@@ -1,0 +1,85 @@
+{
+  "title": "Behind the Curtain: Unsafe AI houses",
+  "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+  "pub_date": "2026-12-10",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+  "body": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices. A senior government official told us they worry the companies are \"reckless,\" allowing broad staff access to floors where advanced AI is built. Threat level: The systems being built by Anthropic, OpenAI and Google are capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire internet. Yet they're subject to less oversight than nuclear power plants, defense contractors or even airplane manufacturers. A senior administration official told us: \"These companies have the mentality of scrappy startups, but with a nation-state level of power. They're sophisticated in so many ways. But we've been asking them to step up their focus on operational security and counterespionage.\" The intrigue: NSA employees face strict limits on what they can take home and criminal penalties for mishandling classified information. Personal phones aren't allowed in secure workspaces. AI employees, by contrast, can work remotely on laptops that allow access to powerful unreleased models, which aren't yet safe for public release. Once a lab decides to test an unreleased model internally, large swaths of employees tend to get access. The companies' thinking, sources tell Axios' Madison Mills, is that the more people who test a model, the more likely they are to uncover new capabilities and potentially unwanted behaviors before public release. Inside their offices, many top companies haven't siloed off the spaces where their most cutting-edge AI work happens, multiple sources tell us. An exception: The research used to train models is kept under tight controls at some companies, in part because it's so consequential to the labs' success. Nuclear power plants are private for-profit businesses. But the government sets the security standard, licenses the facility, and keeps inspectors on site. Defense contractors work similarly, with cleared staff and classified facilities inside private companies. Boeing has FAA officials on site to monitor the assembly of new planes. The intelligence community considers frontier AI far more dangerous — worrisome enough that it reviews all unreleased models to ensure they don't pose a threat to U.S. security. The NSA and others recently warned U.S. companies to move fast to dramatically tighten their security because unreleased AI models are close to cracking encryption, the deadbolt for digital privacy worldwide. Between the lines: Top AI executives have long warned employees about the threat of espionage. \"We have been warning about this for years,\" Brianna Rosen, a former White House national security official, told the Financial Times . \"They urgently need to raise their security postures as an industry.\" Trump refuses to regulate the AI companies for fear it would slow down their progress and allow China to narrow America's advantage on the most advanced models. But China has a long history of using spies, espionage, and thievery to steal U.S. secrets. The unreleased AI models, particularly ones using recursive self-improvement ( RSI ) to train AI to build itself, are considered the most lethal and coveted weapons on Earth, the modern nuclear bomb. It's akin to allowing private companies in the '40s to build the atom bomb on an office floor on Mission Street. Zoom in: Frontier AI players are often called \"labs\" for a reason. In some corners, they are spiritually similar to academia. Even with the cutthroat nature of the AI race, researchers have long cultivated a collaborative rapport, even across companies. That atmosphere still prevails at many top AI companies, which have yet to strictly limit employee access to the spaces where tremendously powerful models are built and tested. Some companies have recently tightened security protocols after protests or threats to top executives. But visitors to many top startups can roam relatively open entryways without much difficulty. The security is far stricter at many Fortune 500 companies, or in U.S. federal buildings, Broadway theaters, sports stadiums and the Smithsonian, which require visitors to pass through metal detectors. Here's what Trump and Congress could do to fix it: Require advanced AI training inside NSA-secured facilities. Treat it like Los Alamos. The complication is compute and logistics. Short of nationalizing the technology, implement security like that at nuclear power plants, or require the most advanced work to be done at NSA-secured facilities. Brad Smith, Microsoft's president and vice chair, noted Tuesday in an AI-safety proposal that in \"other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories.\" He added later that a \"similar approach should be considered for AI.\" One option is a licensing regime for frontier labs: Mandatory security standards for model weights, government counterintelligence monitoring against state hackers, and vetting hundreds of people with access to the crown jewels. The bottom line: The U.S. government treats frontier AI like a national security asset, with export restrictions on chips and increasingly stringent monitoring from the intelligence bureaucracy. Now it needs to guard the factory floor. Disclosure: Axios has a content licensing and technology agreement with OpenAI, emphasizing expanding local news coverage . Go deeper : \"The NSA's secret scramble to slow down AI,\" by Jim VandeHei.",
+  "vocab_count": 5,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The NSA stress-tests these models and sometimes slows their release for security",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices. A senior government official told us th",
+      "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Frontier AI players are often called \"labs\" for a reason. In some corners, they",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Frontier AI players are often called \"labs\" for a reason. In some corners, they are spiritually similar to academia. Even with the cutthroat nature of the AI race, researchers have long cultivated a collaborative rapport, even across compan",
+      "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: NSA employees face strict limits on what they can take home and criminal penalti",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: NSA employees face strict limits on what they can take home and criminal penalties for mishandling classified information. Personal phones aren't allowed in secure workspaces. AI employees, by contrast, can work remotely on laptops that all",
+      "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: Top AI executives have long warned employees about the threat of espionage. \"We",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: Top AI executives have long warned employees about the threat of espionage. \"We have been warning about this for years,\" Brianna Rosen, a former White House national security official, told the Financial Times . \"They urgently need to raise",
+      "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: The U.S. government treats frontier AI like a national security asset, with expo",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: The U.S. government treats frontier AI like a national security asset, with export restrictions on chips and increasingly stringent monitoring from the intelligence bureaucracy. Now it needs to guard the factory floor. Disclosure: Axios has",
+      "source": "Axios — Behind the Curtain: Unsafe AI houses (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-11T00:47:30+00:00"
+}

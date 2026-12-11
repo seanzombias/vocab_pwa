@@ -1,0 +1,50 @@
+{
+  "title": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures",
+  "url": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
+  "pub_date": "2026-12-10",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures (2026-12-10)",
+  "body": "Hackers have carried out thousands of AI-assisted cyberattacks in recent months, far exceeding what's been publicly disclosed, sources tell Axios. Why it matters: The estimate offers a window into how quickly AI is allowing hackers to scale their intrusions — a 100-fold increase since July, by one key company's account. \"What worries me most is that we're about to find a lot more break-ins than anyone has the people to clean up,\" Chris Krebs, former director of the U.S. Cybersecurity and Infrastructure Security Agency, told Axios. The big picture: Hackers can now enlist freely available, open-source AI agents and hacking tools to find weaknesses and carry out attacks with little human intervention. And experts warn that a tsunami of cyberattacks is only going to get worse as AI systems grow more powerful. Tallies from cybersecurity companies, insurers, network providers and others point to thousands of AI-assisted attacks in recent months, according to sources and analysis by Axios. The FBI issued its second warning about autonomous hacking tools on Saturday, noting that hackers are dramatically shortening the time between a system break-in and data theft, or worse. Cybersecurity company CrowdStrike said the number of AI-assisted intrusions it's observed has increased almost 100-fold since July, and the caseload of Cisco's threat intelligence team more than doubled in October and November year over year, according to a spokesperson. Driving the news: Both Russian ransomware gangs and Chinese-speaking hackers are using these freely available tools, top security executive Alex Stamos told Axios. The European Commission , DoorDash and the College Board have all been linked in recent weeks to investigations into suspected or confirmed AI-assisted cyberattacks. The New York Times reported Friday that a string of cyberattacks targeting U.S. government agencies was most likely the work of China-affiliated hackers using AI. Demand has grown so high for cybersecurity work that some firms have been turning away hacking victims, Reuters reported last week. By the numbers: Getting a precise victim count is nearly impossible right now, and experts warn that estimates likely underestimate the true number of victims. Levi Gundert, chief security officer at Recorded Future, said his team is tracking thousands of AI-enabled hacking tools. The ones researchers can see have an average of 50 targets each. Using a conservative estimate that 10% to 20% of those have been compromised, the number of victims extends into the thousands, Gundert said. Zoom in: Cyber insurer Coalition's incident response team has handled more than 1,100 cases this year, up from more than 700 in 2024, and is seeing more of the types of attacks that AI hacking tools enable. CrowdStrike observed roughly 600 AI-assisted intrusions in October and November, Adam Meyers, senior vice president of counter-adversary operations at the company, told Axios. Palo Alto Networks' Unit 42 has identified more than 700 organizations targeted by autonomous AI hacking tools since September, Sam Rubin, the team's senior vice president of consulting and threat intelligence, told Axios. Sophos has responded to hundreds of cases involving autonomous or AI-assisted attacks, which now make up the majority of its caseload, said Jacob Dorval, senior director of threat operations. His team believes attackers gained \"viable initial access to a significant number\" of the organizations they've assisted. Yes, but: The sheer volume of these attacks doesn't necessarily reflect their sophistication. Snehal Antani, CEO and co-founder of AI security startup Horizon3.ai, likened the capabilities of Artex, one of the most powerful new AI hacking tools, to \"script kiddies on steroids, executing the basics of an attack extremely quickly.\" The FBI's latest advisory noted that Artex leaves surprisingly obvious fingerprints on the systems it targets, making it easier for security teams to detect its activity. What to watch: Today's freely available AI hacking tools could soon give way to more sophisticated, harder-to-detect alternatives. Antani, a former top military technology officer, anticipates these frameworks will evolve significantly over the next six months. Meyers expects more hacking groups to start building their own autonomous frameworks that automate their preferred attack methods. Go deeper : The terrifying rise of AI hacking tools",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The estimate offers a window into how quickly AI is allowing hackers to scale th",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The estimate offers a window into how quickly AI is allowing hackers to scale their intrusions — a 100-fold increase since July, by one key company's account. \"What worries me most is that we're about to find a lot more break-ins than anyon",
+      "source": "Axios — Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Both Russian ransomware gangs and Chinese-speaking hackers are using these freel",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Both Russian ransomware gangs and Chinese-speaking hackers are using these freely available tools, top security executive Alex Stamos told Axios. The European Commission , DoorDash and the College Board have all been linked in recent weeks ",
+      "source": "Axios — Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Cyber insurer Coalition's incident response team has handled more than 1,100 cas",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Cyber insurer Coalition's incident response team has handled more than 1,100 cases this year, up from more than 700 in 2024, and is seeing more of the types of attacks that AI hacking tools enable. CrowdStrike observed roughly 600 AI-assist",
+      "source": "Axios — Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures (2026-12-10)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-11T00:47:30+00:00"
+}
