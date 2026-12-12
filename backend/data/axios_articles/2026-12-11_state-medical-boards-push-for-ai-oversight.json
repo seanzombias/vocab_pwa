@@ -1,0 +1,50 @@
+{
+  "title": "State medical boards push for AI oversight",
+  "url": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+  "pub_date": "2026-12-11",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — State medical boards push for AI oversight (2026-12-11)",
+  "body": "The latest push for new guardrails on medical AI is coming from state medical boards, as the use of autonomous agents in health settings proliferates without an established regulatory framework in place. Why it matters: It's an attempt to update the parameters around clinical care amid a broader debate over whether the tools can supplant doctors. Rapid advances in AI are driving the belief that medical boards have a role regulating tools and technologies, not just the providers that use them. Driving the news: The Federation of State Medical Boards this week issued a draft report on regulating AI that recommends evaluating and credentialing AI tools similar to the way physicians are licensed. The group recommends establishing a national information clearinghouse that spells out a tool's capabilities, tracks where it's deployed, collects performance results and reports of errors or patient harm, and identifies who's accountable if something goes wrong. States would step in when there's a complaint and could pause use of the tool if needed. The system would resemble the data banks that help licensing boards, hospitals and other providers flag performance or disciplinary issues about a clinician. \"Whenever an AI tool engages in assisting in delivery of care, it's the practice of medicine,\" Hank Chaudhry, the federation's CEO, told Axios. \"Our view is that there should always be an accountable licensee in the loop.\" The group is expected to finalize recommendations in April that, if adopted, could be the basis for new state laws and regulations. Between the lines: The push for more control comes as AI agents are being deployed to refill prescriptions, coordinate care, assist in diagnosis and synthesize patient records, often with limited human supervision . That's left state and federal regulators playing catch-up and sorting out their respective authorities. AI tools generally are regulated as medical devices on the federal level but perform clinical tasks that are overseen by state licensing boards. In January, the FDA revised guidance twice on clinical decision software in ways that would make some uses fall outside device review. An FDA discussion paper in August contemplated evaluating generative AI-enabled devices the same way physicians are evaluated, using benchmarks for safety and proficiency and ongoing assessments. Meanwhile, the Advanced Research Projects Agency for Health has launched an effort to build an AI agent for round-the-clock heart care and work with the FDA on regulations for a new class of patient-facing clinical AI. The state medical boards are staking out their turf by proposing a layered approach in which tools go through federal reviews, a period of supervised deployment and independent evaluation before they're greenlit for specific tasks and listed on the national registry. Health systems and organizations in participating states could then deploy a tool without seeking separate state approval. The draft report calls for setting a \"ceiling on autonomy\" based on risk — for example, preventing AI from initiating the prescription of a controlled substance. And while it acknowledges AI's ability to expand care in underserved areas, it says there still may be circumstances where withholding a tool is appropriate, if there isn't enough oversight or evidence. \"An autonomous clinical AI tool should still perform at or above the applicable standard of care for a licensed clinician performing the same clinical function, assessed in the setting of use,\" the report states. \"Patients ... should never become the testing ground for AI tools that have not met that standard.\" Friction point: Figuring out accountability could be challenging. The report recommends that hospitals or health systems that deploy AI systems arrange clinical oversight, with tools supervised by clinicians licensed to perform the function. \"Each individual answers for their own supervisory conduct, not for every decision the tool makes,\" the document states. The group's recommendations only cover AI for specific clinical uses and not general-purpose tools like chatbots that patients may consult about their own health. Nor does the report resolve lingering liability questions if AI makes a mistake. What we're watching: Six states have set up supervised testing environments, led by Utah, which has authorized pilots for prescription refills, acne treatment and other uses.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: It's an attempt to update the parameters around clinical care amid a broader deb",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: It's an attempt to update the parameters around clinical care amid a broader debate over whether the tools can supplant doctors. Rapid advances in AI are driving the belief that medical boards have a role regulating tools and technologies, ",
+      "source": "Axios — State medical boards push for AI oversight (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The Federation of State Medical Boards this week issued a draft report on regula",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The Federation of State Medical Boards this week issued a draft report on regulating AI that recommends evaluating and credentialing AI tools similar to the way physicians are licensed. The group recommends establishing a national informati",
+      "source": "Axios — State medical boards push for AI oversight (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: The push for more control comes as AI agents are being deployed to refill prescr",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: The push for more control comes as AI agents are being deployed to refill prescriptions, coordinate care, assist in diagnosis and synthesize patient records, often with limited human supervision . That's left state and federal regulators pl",
+      "source": "Axios — State medical boards push for AI oversight (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-12T00:54:45+00:00"
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
+  "url": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+  "pub_date": "2026-12-11",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+  "body": "Many of America's top AI researchers would face significant hurdles to obtaining the most sensitive level of U.S. security clearance because of their backgrounds or unconventional lifestyles, industry and government sources tell Axios. Why it matters: U.S. national security officials and top AI companies are privately discussing a modified version of nationalizing AI — potentially classifying frontier research or requiring tighter federal oversight or security, the sources tell us. But many top researchers couldn't clear the security background checks that often are required to handle sensitive or top-secret materials or programs. Driving the news: Some of the most experienced and prized researchers at top AI companies are paid hundreds of millions of dollars a year or more, and retaining them is a top priority for every CEO. Yet some would face significant obstacles moving into a tightly controlled U.S. national security environment. That raises the risk they could walk away if clearances are required. Many were born outside the U.S., including in China, which is now at the center of the controversy engulfing Nvidia CEO Jensen Huang. Frequent practices in the research community would complicate any effort to obtain security clearances. Foreign travel is routine and occasionally part of the job. Polyamory (multiple simultaneous lovers) and drug use, including marijuana and psychedelics, are also common. What they're saying: \"There is a chance that some of the best and brightest don't want that clearance,\" said Brian Contos , field chief information security officer at Mitiga, a cloud security firm. \"They don't want to go through that process.\" Between the lines: Some researchers are also likely to resist that level of government involvement in AI on principle. U.S. national security officials and top AI companies are moving closer to a reality where some of America's most powerful AI technology could be classified, federally overseen or supervised with significantly more rigor, sources tell Axios. Close observers of the industry, including Stratechery author Ben Thompson, have taken to calling this \" soft nationalization .\" The push has accelerated after recent breakthroughs on encryption , growing alarm over the safety of unreleased models , and warnings that the leading companies are too vulnerable to foreign hacking and espionage. Zoom in: Discussions inside the government and at companies revolve around treating frontier AI development as akin to classified military research or a modern Manhattan Project. Options include: Embedding national security personnel inside companies. Requiring federal approval before companies deploy their most advanced models. That process already exists on a voluntary basis and has involved the National Security Agency, Axios has reported . Pairing tighter federal control with financial backstops, including loan guarantees, tax credits or direct equity stakes . That possibility, floated in the past, has resurfaced in some circles, sources say. The big picture: The clearance question is set to be an early stumbling block. The NSA said it's working with U.S. AI companies to secure their technology, warning that \"foreign intelligence services are actively targeting their models, research and people.\" Some of the AI research the government now considers critical to national security was built by people within a subculture that will present unique challenges for the security clearance process. A primary issue is how many top employees at U.S. companies were born in China and other countries. Many even went to one institution, Tsinghua University in Beijing. Alumni have helped populate the AI ranks of companies including OpenAI, Google, Meta and SpaceX. In general, most non-U.S. citizens are ineligible for standard security clearances , potentially putting some of the industry's top researchers out of reach. The intrigue: The challenge for some U.S.-born employees is the prevalence of recreational drug use, nonmonogamous relationships and a general skepticism of authority, sources told Axios. Some researchers live in or have lived in communal houses where polyamory and experimentation with marijuana, psychedelics and other federally restricted substances are not uncommon, sources said. The background check process also gauges the potential for blackmail attempts, which could stem from sexual activity with strangers, and the probing into one's personal life could extend to known sexual partners and any perceived risk they might pose. Yes, but: Obtaining a clearance is only the beginning of what could be a significant lifestyle adjustment for some AI researchers — though unconventional personal lives aren't automatically disqualifying. Background checkers place a premium on applicants' honesty about their personal lives. Private, discreet conduct can mitigate concerns. How it works: Obtaining a security clearance can take months or even years, depending on the level of access. The challenges have already proved to be an obstacle in the U.S. effort to review top models, with potential candidates facing lengthy delays that force officials to turn to potential workarounds, sources told Axios. Applicants fill out lengthy questionnaires detailing their personal relationships, foreign travel, financial interests and drug use. Investigators interview friends, former employers and others whom applicants may not have listed as references. Some applicants may also have to take a polygraph examination. State of play: Inside top U.S. AI companies, employees have long anticipated some form of nationalization as the technology becomes more powerful, according to multiple sources. Some researchers — deeply concerned about the safety of their own technology and the concentration of power inside frontier AI companies — said they welcome greater government involvement. For others, their comfort level with government control depends in part on who's in the White House. There's also concern that steps toward nationalization and national security restrictions could slow down progress and jeopardize America's competitive advantage. The bottom line: Washington is grappling with who should control the most expensive and powerful technology in history — and whether the people building it can work within constraints needed to protect national security.",
+  "vocab_count": 7,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: U.S. national security officials and top AI companies are privately discussing a",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: U.S. national security officials and top AI companies are privately discussing a modified version of nationalizing AI — potentially classifying frontier research or requiring tighter federal oversight or security, the sources tell us. But m",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Some of the most experienced and prized researchers at top AI companies are paid",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Some of the most experienced and prized researchers at top AI companies are paid hundreds of millions of dollars a year or more, and retaining them is a top priority for every CEO. Yet some would face significant obstacles moving into a tig",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Discussions inside the government and at companies revolve around treating front",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Discussions inside the government and at companies revolve around treating frontier AI development as akin to classified military research or a modern Manhattan Project. Options include: Embedding national security personnel inside companie",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: The challenge for some U.S.-born employees is the prevalence of recreational dru",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: The challenge for some U.S.-born employees is the prevalence of recreational drug use, nonmonogamous relationships and a general skepticism of authority, sources told Axios. Some researchers live in or have lived in communal houses where po",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: Some researchers are also likely to resist that level of government involvement",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: Some researchers are also likely to resist that level of government involvement in AI on principle. U.S. national security officials and top AI companies are moving closer to a reality where some of America's most powerful AI technology cou",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"There is a chance that some of the best and brightest don't want that clearance",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"There is a chance that some of the best and brightest don't want that clearance,\" said Brian Contos , field chief information security officer at Mitiga, a cloud security firm. \"They don't want to go through that process.\"",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Washington is grappling with who should control the most expensive and powerful",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Washington is grappling with who should control the most expensive and powerful technology in history — and whether the people building it can work within constraints needed to protect national security.",
+      "source": "Axios — Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-12T00:54:45+00:00"
+}

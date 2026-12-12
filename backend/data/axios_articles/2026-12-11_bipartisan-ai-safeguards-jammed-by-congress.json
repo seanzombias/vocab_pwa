@@ -1,0 +1,39 @@
+{
+  "title": "Bipartisan AI safeguards jammed by Congress",
+  "url": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+  "pub_date": "2026-12-11",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Bipartisan AI safeguards jammed by Congress (2026-12-11)",
+  "body": "Congressional dysfunction is delaying even the earliest, bipartisan efforts to keep sensitive computer chips out of China. Several AI national security bills were on track to pass with the annual National Defense Authorization Act , but senators now worry they may get kicked down the road. Why it matters: Government and industry are pleading for action . But it's a sign of the hurdles ahead in getting a slow, divided Congress to regulate a technology that's evolving at lightning speed. There's also been a push to add an additional $2 billion for the NSA for cybersecurity and artificial intelligence. \"This funding is a down payment on the work we need to do,\" Senate Intel ranking member Mark Warner (D-Va.) told Politico . But the House failed to advance the NDAA on Thursday, and the Senate bill has been stalled. House Appropriations Chair Tom Cole (R-Okla.) told us appropriators are still discussing the defense authorization bill and it \"could certainly pass\" before Congress leaves town next week. \"The NDAA is not optional. Congress must pass this critical legislation to safeguard our national security and stop our best chips from going to China,\" Sen. Jim Banks (R-Ind.) told us in a statement. The NDAA has been passed every year for more than six decades. Zoom in: The bills included in the Senate's NDAA specifically target China's ability to access advanced chips from the U.S. The Overwatch Act, led by Banks , would tighten export controls on advanced chips to U.S. adversaries. The Chip Security Act, led by Sen. Tom Cotton (R-Ark.), would require safeguards against chip smuggling or diversion to unauthorized destinations. The Multilateral Alignment of Technology Controls on Hardware Act (MATCH), led by Sen. Pete Ricketts (R-Neb.), would restrict China's access to chip-making equipment. What's next: The Senate is preparing to grill Commerce Secretary Howard Lutnick next week over his role in green-lighting the sale of some advanced Nvidia chips to a company with ties to China.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: Government and industry are pleading for action . But it's a sign of the hurdles",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: Government and industry are pleading for action . But it's a sign of the hurdles ahead in getting a slow, divided Congress to regulate a technology that's evolving at lightning speed. There's also been a push to add an additional $2 billion",
+      "source": "Axios — Bipartisan AI safeguards jammed by Congress (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: The bills included in the Senate's NDAA specifically target China's ability to a",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: The bills included in the Senate's NDAA specifically target China's ability to access advanced chips from the U.S. The Overwatch Act, led by Banks , would tighten export controls on advanced chips to U.S. adversaries. The Chip Security Act,",
+      "source": "Axios — Bipartisan AI safeguards jammed by Congress (2026-12-11)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-12T00:54:45+00:00"
+}
