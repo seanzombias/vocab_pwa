@@ -1,0 +1,59 @@
+{
+  "title": "AI-fueled chaos marches into everyday life",
+  "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+  "pub_date": "2026-12-12",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — AI-fueled chaos marches into everyday life (2026-12-12)",
+  "body": "This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches. All year, heads of the top AI labs, alongside intel and cyber experts, have been warning us about what's coming as AI rapidly advances. This is what they're talking about. Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or which software you use at work. Just this week, you might have seen disruptions to… Your unemployment check: Cyberattacks hit unemployment systems in at least 17 states, AP reports . Many Americans couldn't file claims, and some didn't get money they'd been counting on to pay their bills. On Friday, Maryland declared a state of emergency over the attacks. Your retirement: Some customers of Principal Financial Group, one of America's largest 401(k) providers, have been locked out of their accounts for more than a week. The company took systems offline after detecting suspicious activity and says its investigation hasn't found evidence that customer accounts or data have been impacted. Your company: Microsoft disclosed a vulnerability in software that's used to run websites and business apps. Then, in less than two days, hackers exploited it to attack nearly 3,000 organizations, cybersecurity firm Huntress reports . Zoom in: Alarm bells are getting louder in D.C. JPMorgan Chase CEO Jamie Dimon and Microsoft President Brad Smith briefed lawmakers Tuesday on the growing threat of AI-powered attacks on critical infrastructure, including banks. Congress wants to direct an additional $2 billion to the National Security Agency to help the agency respond to AI threats, Politico reports . \"There are days in this job where you get sick to your stomach, and this was one of those days,\" Rep. Pat Fallon (R-Texas) told reporters Thursday after Nvidia CEO Jensen Huang's classified testimony about the potential national security threat from his affair with a suspected Chinese spy. The big picture: We're living in the age of \" post-processable velocity \" — when change is too rapid for any person, company or government to respond in real time. \"If you imagine policy and civil society on one side and the AI companies on the other, it's like a turtle and a rocket,\" UChicago economist Jens Ludwig said recently . What to watch: The technology spurring the chaos is only getting better, faster. OpenAI dropped its latest and most capable model yet, GPT-6.3 Astra , on Friday. In a paper published by Anthropic on Thursday, researchers estimated AI could advance to \"a level of intelligence that is plausibly beyond even the best human experts\" by December 2028, unless development is slowed. At a meeting with tech giants and government officials last week, Anthropic and OpenAI researchers warned that they'd uncovered weaknesses in a type of encryption that protects some bank transactions and private communications, The New York Times reports . They warned that China was likely close behind in finding a way to crack it. Sign of the times: Costco CEO Ron Vachris told CNBC's Jim Cramer Thursday night that Americans have been panic-buying toilet paper and water this fall as cyber incidents pile up. The bottom line: Don't panic. Prepare .",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: You might not feel it yet. But that's starting to depend more and more on which",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: You might not feel it yet. But that's starting to depend more and more on which state you live in or which company handles your money or which software you use at work. Just this week, you might have seen disruptions to… Your unemployment c",
+      "source": "Axios — AI-fueled chaos marches into everyday life (2026-12-12)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Alarm bells are getting louder in D.C. JPMorgan Chase CEO Jamie Dimon and Micros",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Alarm bells are getting louder in D.C. JPMorgan Chase CEO Jamie Dimon and Microsoft President Brad Smith briefed lawmakers Tuesday on the growing threat of AI-powered attacks on critical infrastructure, including banks. Congress wants to di",
+      "source": "Axios — AI-fueled chaos marches into everyday life (2026-12-12)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Don't panic. Prepare",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Don't panic. Prepare .",
+      "source": "Axios — AI-fueled chaos marches into everyday life (2026-12-12)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-12T23:26:59+00:00"
+}
