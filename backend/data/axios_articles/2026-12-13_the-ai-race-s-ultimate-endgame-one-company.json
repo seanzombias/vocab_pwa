@@ -1,0 +1,72 @@
+{
+  "title": "The AI race's ultimate endgame: One company",
+  "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
+  "pub_date": "2026-12-13",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — The AI race's ultimate endgame: One company (2026-12-13)",
+  "body": "The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology could — or perhaps should — be controlled by a single company. Why it matters: Anthropic's ascent in the AI race has conferred the company both enormous wealth and an intimate understanding of the technology's dangers. Its leaders openly question whether the competitive forces driving AI's progress are compatible with humanity's survival. The big picture: Fresh off the largest IPO in history , Anthropic is pursuing an increasingly expansive vision for its business while advocating stringent new restrictions on AI development. Insiders have long discussed the prospect of Anthropic becoming a \"unicompany\" — supplying superior intelligence to virtually every industry, from cybersecurity to pharmaceuticals to software. Claude's growing suite of workplace applications , from spreadsheets to design tools, is already putting Anthropic in direct competition with some of its own investors, including Microsoft and Google. CEO Dario Amodei wrote last week that Anthropic is \"working to replace as many third-party dependencies as we can with internally built software\" made with Claude. Behind the scenes: As Anthropic builds ever more powerful AI, its researchers are grappling with growing uncertainty about how to keep those systems under human control. On Tuesday, the company imposed new restrictions on using Claude to crack encryption after a mathematical breakthrough stoked panic over the security of the entire digital economy. On Thursday, Anthropic revealed that its latest internal system, dubbed Model 7, represents such a leap in intelligence that researchers fear it could outwit the humans tasked with preventing catastrophic harm. The other side: Anthropic faces formidable resistance to its ambitions — from the Trump administration , from rival labs and from a powerful contingent of Silicon Valley executives and investors who accuse the company of pursuing regulatory capture. OpenAI's release Friday of Astra 6.3 , which has drawn rave reviews, is a reminder of how fluid the technological hierarchy remains. Anthropic's lobbying has fueled suspicions among venture capitalists that the company seeks to stifle open-source AI and cement its position as the economy's dominant supplier of intelligence. In a \"60 Minutes\" interview airing Sunday, Amodei suggested Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg fundamentally misunderstand how AI differs from conventional software. The intrigue: The difficulty of slowing down without ceding ground to rivals helps explain why some industry leaders have entertained one seemingly outlandish proposal — merging the major AI labs. In October, OpenAI CEO Sam Altman floated the creation of a single entity to develop advanced AI as one of three possible ways to slow the pace of progress and preserve human control, The Information reported. He called it the \"Demis plan\" — a variation on a decade-old proposal by DeepMind co-founder Demis Hassabis to establish an AI equivalent of CERN, the international particle physics laboratory. Amodei, whose philosophical differences with Altman helped give rise to Anthropic, was asked about the proposal by TIME , which named him Person of the Year on Thursday. \"You could merge all the companies into one company. I don't know if that would be great from a market or consumer perspective, but it's definitely one approach you should consider,\" Amodei said. He described consolidation as one of perhaps 20 ideas that could warrant consideration in 2027. Flashback: OpenAI's founding charter , which Amodei helped draft in 2018, envisioned a moment when the imperative of developing AI safely would supersede the imperative of winning the race. OpenAI pledged to \"stop competing with and start assisting\" any rival on the verge of achieving artificial general intelligence first, provided it was \"value-aligned\" and \"safety-conscious.\" The charter identified a potential trigger for that arrangement: a rival having a better-than-even chance of achieving AGI within two years. What's next: Eight years later, researchers working with Anthropic are contemplating a two-year horizon for something even more profound than AGI — superintelligence. The authors of new research published Thursday put the odds of AI vastly surpassing the best humans at most cognitive tasks by the end of 2028 at better than 50%, absent interventions to slow development. The leap in intelligence could be as significant as the entire evolution of AI since GPT-2, the rudimentary 2019 model that struggled to string together coherent sentences. The bottom line: The race to build superintelligence is testing one of the central tenets of capitalism: that competition is the best antidote to dangerous concentrations of power. Axios' Madison Mills contributed reporting.",
+  "vocab_count": 4,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: Anthropic's ascent in the AI race has conferred the company both enormous wealth",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: Anthropic's ascent in the AI race has conferred the company both enormous wealth and an intimate understanding of the technology's dangers. Its leaders openly question whether the competitive forces driving AI's progress are compatible with",
+      "source": "Axios — The AI race's ultimate endgame: One company (2026-12-13)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Flashback",
+      "phrase": "Flashback: OpenAI's founding charter , which Amodei helped draft in 2018, envisioned a mome",
+      "meaning": "Axios 专栏固定用语：Flashback",
+      "sentence": "Flashback: OpenAI's founding charter , which Amodei helped draft in 2018, envisioned a moment when the imperative of developing AI safely would supersede the imperative of winning the race. OpenAI pledged to \"stop competing with and start assisting\" a",
+      "source": "Axios — The AI race's ultimate endgame: One company (2026-12-13)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: The difficulty of slowing down without ceding ground to rivals helps explain why",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: The difficulty of slowing down without ceding ground to rivals helps explain why some industry leaders have entertained one seemingly outlandish proposal — merging the major AI labs. In October, OpenAI CEO Sam Altman floated the creation of",
+      "source": "Axios — The AI race's ultimate endgame: One company (2026-12-13)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: The race to build superintelligence is testing one of the central tenets of capi",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: The race to build superintelligence is testing one of the central tenets of capitalism: that competition is the best antidote to dangerous concentrations of power. Axios' Madison Mills contributed reporting.",
+      "source": "Axios — The AI race's ultimate endgame: One company (2026-12-13)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-13T23:16:43+00:00"
+}
