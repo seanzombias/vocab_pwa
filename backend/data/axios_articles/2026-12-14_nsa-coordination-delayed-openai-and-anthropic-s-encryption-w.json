@@ -1,0 +1,111 @@
+{
+  "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+  "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+  "pub_date": "2026-12-14",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+  "body": "The U.S. government's involvement in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, according to a person familiar with the discussions. The government took its time understanding the discoveries before acting — but some worry that the delay ate into the already narrow window American businesses have to prepare for the possibility that foreign adversaries independently find the same things. Why it matters: AI is forcing Washington to rethink not just how it handles sensitive math and science discoveries , but also how fast it operates, at a time when some of the most consequential breakthroughs are happening outside government walls at an unprecedented pace. Driving the news: More than 200 cryptography and security researchers have signed an open letter calling on OpenAI and Anthropic to ease new restrictions on using their models to study weaknesses in encryption. The restrictions followed company discussions and coordination with the U.S. government over new model discoveries that threatened systems for securing private messages, bank transactions and web traffic. The letter's signatories include the creators of some of the world's most widely used encryption technologies. Spokespeople for OpenAI and Anthropic did not respond to a request for comment, although both companies have said they've been consulting closely with U.S. officials on what information to disclose and when. Behind the scenes: Some outside experts didn't start learning about the AI labs' discoveries until Nov. 23, the Monday before Thanksgiving, the person familiar with the discussions said. Representatives from some of the country's largest technology companies received a briefing on the encryption threats during a Dec. 2 meeting at Anthropic's headquarters, the person said. At that point, the clock had been ticking for some time, as Anthropic CEO Dario Amodei made clear in a \" 60 Minutes \" interview Sunday. He also said the timeline was clear — if they had the discovery, Chinese labs were about six months away from having it too. The big picture: AI companies' rapid scientific breakthroughs are forcing a debate over how much influence U.S. intelligence agencies should have over private research with national security implications. The NSA says its collaboration with AI companies is meant to protect American technological advances , not hinder them. Foreign intelligence services are actively targeting the companies' models, research and employees, NSA Director Gen. Joshua Rudd said in a statement shared with Axios. Between the lines: The NSA's dual missions of protecting U.S. government systems and spying on foreign adversaries have long fueled mistrust within the cryptography community. In the 1990s, the Clinton administration's push to popularize an NSA-designed encryption chip that would preserve government access to encrypted communications faced fierce opposition from cryptographers and technology companies. Christopher Soghoian, a former privacy and security adviser to Sen. Ron Wyden (D-Ore.), said the lack of actionable information about the latest discoveries has made it difficult for businesses to assess the threat. \"The secrecy and the panic and the speculation is what made this worldwide news, not the actual findings,\" Soghoian said. Zoom in: Cryptographers have historically relied on open research and peer review to identify weaknesses in encryption and develop stronger alternatives. But the AI companies' latest closely guarded findings have undergone little independent peer review. More broadly, even cryptographers employed by AI companies aren't always brought in to assess new discoveries, Nicky Mouha, founder of KeyCryptic, told Axios. The intrigue: Efforts to contain potentially dangerous AI discoveries could inadvertently give foreign adversaries an advantage, some experts fear. Anthropic's recent restrictions on cryptanalysis could also drive cryptographers to Chinese AI tools, inadvertently helping U.S. competitors improve their own models, Soghoian said. Restrictions could also hinder researchers' ability to identify potential weaknesses in the very encryption standards the government is urging businesses to adopt, a person familiar with the matter told Axios. State of play: Washington is moving quickly to get American businesses to upgrade their encryption systems, with U.S. officials and agencies holding a flurry of meetings with executives from various industries, sources tell Axios. The NSA held classified briefings with tech and cybersecurity firms on AI threats to encryption, while the White House hosted a high-level Cabinet meeting and a CEO roundtable on cybersecurity and critical infrastructure. OpenAI and Anthropic briefed House lawmakers on their findings, and banks are building transition plans with government officials. Some agreed to an accelerated four-month timeline to complete encryption upgrades, according to a person familiar with the discussions. Yes, but: Some cryptographers believe the AI companies bear more responsibility than the NSA for leaving the broader scientific community in the dark. Mouha said the NSA's approach is consistent with how the agency has historically communicated sensitive encryption discoveries, providing guidance without disclosing technical details. The bottom line: \"The real responsibility here is on OpenAI and Anthropic to make their results public, but unfortunately, they don't want to do that,\" Mouha said. Go deeper: AI's \"soft nationalization\" hits clearance snag",
+  "vocab_count": 7,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: AI is forcing Washington to rethink not just how it handles sensitive math and s",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: AI is forcing Washington to rethink not just how it handles sensitive math and science discoveries , but also how fast it operates, at a time when some of the most consequential breakthroughs are happening outside government walls at an unp",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: More than 200 cryptography and security researchers have signed an open letter c",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: More than 200 cryptography and security researchers have signed an open letter calling on OpenAI and Anthropic to ease new restrictions on using their models to study weaknesses in encryption. The restrictions followed company discussions a",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Cryptographers have historically relied on open research and peer review to iden",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Cryptographers have historically relied on open research and peer review to identify weaknesses in encryption and develop stronger alternatives. But the AI companies' latest closely guarded findings have undergone little independent peer re",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: Efforts to contain potentially dangerous AI discoveries could inadvertently give",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: Efforts to contain potentially dangerous AI discoveries could inadvertently give foreign adversaries an advantage, some experts fear. Anthropic's recent restrictions on cryptanalysis could also drive cryptographers to Chinese AI tools, inad",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: The NSA's dual missions of protecting U.S. government systems and spying on fore",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: The NSA's dual missions of protecting U.S. government systems and spying on foreign adversaries have long fueled mistrust within the cryptography community. In the 1990s, the Clinton administration's push to popularize an NSA-designed encry",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: \"The real responsibility here is on OpenAI and Anthropic to make their results p",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: \"The real responsibility here is on OpenAI and Anthropic to make their results public, but unfortunately, they don't want to do that,\" Mouha said.",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Go deeper",
+      "phrase": "Go deeper: AI's \"soft nationalization\" hits clearance snag",
+      "meaning": "Axios 专栏固定用语：Go deeper",
+      "sentence": "Go deeper: AI's \"soft nationalization\" hits clearance snag",
+      "source": "Axios — NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks (2026-12-14)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-15T04:09:57+00:00"
+}
