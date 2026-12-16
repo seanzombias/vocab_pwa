@@ -1,0 +1,59 @@
+{
+  "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
+  "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+  "pub_date": "2026-12-16",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens (2026-12-16)",
+  "body": "Evidence of a widening U.S. lead in AI is challenging a long-held article of faith in Silicon Valley and Washington: that beating China demands acceleration at all costs. Why it matters : For years, the threat of Chinese superintelligence has been the American AI industry's ultimate trump card, invoked to justify unprecedented spending, dispense with safety concerns and rationalize risks of existential proportions. A more durable U.S. lead could open a window for restraint at a critical juncture, as researchers warn with growing urgency that advanced AI systems could escape human control . Driving the news : A twin crackdown by the U.S. government and leading AI companies appears to have dealt a significant blow to China's ability to compete at the technological frontier. The Trump administration has tightened restrictions on Chinese companies' access to advanced Nvidia chips, including those housed in overseas data centers. Researchers at China's DeepSeek have privately estimated that their country's lag behind the U.S. could widen from three-to-six months to nine months if distillation is effectively curbed, The Information reports . American developers are also becoming increasingly competitive on cost, long a defining advantage of Chinese AI models, according to a new Rhodium Group analysis . Between the lines: In private conversations with Axios, insiders at leading AI companies have repeatedly questioned whether the competitive threat from China still warrants the industry's extraordinary pace of development. Some see a fundamental paradox in the race to beat China: The very speed of American innovation has helped Chinese developers keep pace. \"China's frontier labs are essentially based in San Francisco,\" Gavin Weinberg, a former Anthropic employee who joined safety organization Encode AI in September, told Axios. China's AI industry remains \"largely emulative,\" said Matt Calkins, CEO of enterprise AI software firm Appian, arguing that its reliance on American breakthroughs makes it unlikely to overtake the U.S. The big picture: Growing alarm over AI's destructive potential is also exposing an unlikely convergence of interests between the world's two superpowers. \"President Xi and the Chinese, the thing they value more than anything is control,\" former President Obama told The New York Times last week. The prospect of AI empowering rogue actors or piercing China's vast censorship apparatus \"terrifies them, maybe more than us,\" Obama said, arguing that those vulnerabilities could create an opening for negotiations. Calkins sees the Chinese leadership's preoccupation with social stability as a natural brake on its pursuit of superintelligence: \"They do not have the appetite to roll the dice and see what happens,\" he told Axios. The intrigue: Beijing's recent purge of Shanghai party chief Chen Jining , who was reportedly viewed by Xi as too permissive on AI development, offers a glimpse into those anxieties. The other side: China doesn't need to win the race to superintelligence to acquire AI capabilities that could threaten American national security. A new model released by DeepSeek came within striking distance of Anthropic's flagship Claude model in a test of its ability to detect software vulnerabilities, at a fraction of the cost. DeepSeek also disclosed progress toward \" recursive self-improvement \" — the ability of AI to engineer increasingly powerful versions of itself, potentially triggering an explosive acceleration in intelligence. Anthropic CEO Dario Amodei warned on \"60 Minutes\" that China could be just six months behind in discovering the encryption-cracking capabilities that have rattled the U.S. national security establishment. Threat level: Even a commanding technological lead could prove fleeting if American AI companies can't protect their most valuable intellectual and physical property. Hundreds of thousands of advanced AI chips remain inside China , despite the crackdown on Chinese companies' access to computing power overseas. Anthropic warned last week that frontier AI developers lack adequate defenses against sophisticated adversaries seeking to steal their model weights or critical assets. Foreign intelligence services are actively targeting AI companies' models, research and employees, NSA Director Gen. Joshua Rudd said in a statement shared with Axios. What to watch: Amodei sees America's technological lead as a source of leverage in negotiating international safeguards. He told \"60 Minutes\" that Anthropic has begun exploring ways to independently verify countries' compliance with potential agreements governing AI development. Obama likened the opportunity to negotiate such safeguards to previous efforts to contain the proliferation of weapons of mass destruction. The bottom line: The greatest prize for winning the AI race may be the ability to bring the race itself under control.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: Beijing's recent purge of Shanghai party chief Chen Jining , who was reportedly",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: Beijing's recent purge of Shanghai party chief Chen Jining , who was reportedly viewed by Xi as too permissive on AI development, offers a glimpse into those anxieties. The other side: China doesn't need to win the race to superintelligence",
+      "source": "Axios — AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens (2026-12-16)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: In private conversations with Axios, insiders at leading AI companies have repea",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: In private conversations with Axios, insiders at leading AI companies have repeatedly questioned whether the competitive threat from China still warrants the industry's extraordinary pace of development. Some see a fundamental paradox in th",
+      "source": "Axios — AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens (2026-12-16)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: The greatest prize for winning the AI race may be the ability to bring the race",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: The greatest prize for winning the AI race may be the ability to bring the race itself under control.",
+      "source": "Axios — AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens (2026-12-16)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-16T18:29:15+00:00"
+}
