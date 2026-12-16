@@ -1,0 +1,54 @@
+{
+  "title": "The Affordable Care Act exchanges are shrinking",
+  "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking",
+  "pub_date": "2026-12-15",
+  "topics": [
+    "llm"
+  ],
+  "tags": [
+    "AI",
+    "LLM"
+  ],
+  "source": "Axios — The Affordable Care Act exchanges are shrinking (2026-12-15)",
+  "body": "Individual marketplace enrollment fell by more than 5 million this year, according to a new analysis, and all signs point to further shrinkage on Affordable Care Act exchanges next year. Why it matters: It's the largest drop since the ACA marketplaces opened, and it's at least partly due to the expiration of enhanced federal subsidies last year, adding to health affordability challenges. Driving the news: Enrollment in the individual market fell 21% between September 2025 and September 2026, from 25.2 million to 20 million, per a recent KFF analysis . (Around 9 in 10 people on the individual market have ACA coverage.) Beyond the lapse of expanded ACA subsidies, the Trump administration also removed 760,000 individuals it said were fraudulently enrolled. Overall enrollment is still significantly higher than in 2021, the first year in which the larger subsidies were available. But further coverage declines are likely into next year, KFF concludes, noting that the Congressional Budget Office expects another 3.1 million people to leave the individual market. The drop is expected partly because of rising premiums — as insurers expect a greater percentage of customers to have health problems — and partly because Republicans have also changed which lawfully present immigrants are eligible for financial assistance, per the analysis. Premiums for 2027 benchmark silver plans are, on average, 13% higher than they were this year, following a spike of 26% between 2025 and 2026. The big picture: Declining ACA enrollment is only one trend driving fears that America's uninsured population is set to increase as a result of changes made under the Trump administration. The expiration of the subsidies — which were both more generous and applied to more people than the original ACA subsidies did — coincides with Republican-passed changes to Medicaid. Those include both the introduction of work requirements and nearly $1 trillion in reduced federal program spending over the next decade. Renewing the enhanced subsidies and reversing the GOP's Medicaid changes top Democrats' priority list as they take control of both chambers of Congress come January. Between the lines: People with incomes above 400% of the federal poverty level, who don't qualify for federal ACA subsidies, will get hit hardest by premium increases on the exchanges next year. But \"subsidized people who get less of a subsidy than they did in 2025 ... may not be able to continue to afford either the premium or the deductible for another year,\" said KFF's Cynthia Cox, an author of the recent analysis. By the numbers: Some states that run their own ACA exchanges have released updates on enrollment for the 2027 plan year, which runs through January. Many anticipate further declines. As of Dec. 5, the fifth week of open enrollment, California's exchange had seen 10% fewer new sign-ups and 14% fewer renewing customers compared with this time last year. In Maryland, renewals are down nearly 14%, while new enrollments are down about 4% compared with last year. Nevada's marketplace reported 85,000 enrollments during the first 30 days of open enrollment — with more than 3,000 more beneficiaries than were enrolled at the end of the 2026 plan year. But that was down from more than 99,000 at the same point last year. What we're watching: \" I would not be surprised if in the next couple of years, the ACA marketplaces continue to shrink to the point that enrollment looks similar to levels seen before the enhanced premium tax credits,\" Cox said.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: It's the largest drop since the ACA marketplaces opened, and it's at least partl",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: It's the largest drop since the ACA marketplaces opened, and it's at least partly due to the expiration of enhanced federal subsidies last year, adding to health affordability challenges.",
+      "source": "Axios — The Affordable Care Act exchanges are shrinking (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Enrollment in the individual market fell 21% between September 2025 and Septembe",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Enrollment in the individual market fell 21% between September 2025 and September 2026, from 25.2 million to 20 million, per a recent KFF analysis . (Around 9 in 10 people on the individual market have ACA coverage.) Beyond the lapse of exp",
+      "source": "Axios — The Affordable Care Act exchanges are shrinking (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: People with incomes above 400% of the federal poverty level, who don't qualify f",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: People with incomes above 400% of the federal poverty level, who don't qualify for federal ACA subsidies, will get hit hardest by premium increases on the exchanges next year. But \"subsidized people who get less of a subsidy than they did i",
+      "source": "Axios — The Affordable Care Act exchanges are shrinking (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-16T03:16:59+00:00"
+}

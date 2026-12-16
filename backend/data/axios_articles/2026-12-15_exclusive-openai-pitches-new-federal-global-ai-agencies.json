@@ -1,0 +1,59 @@
+{
+  "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+  "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+  "pub_date": "2026-12-15",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Exclusive: OpenAI pitches new federal, global AI agencies (2026-12-15)",
+  "body": "OpenAI CEO Sam Altman and President Greg Brockman will be in Washington on Tuesday to pitch Congress and the Trump administration on considering a new, AI-focused federal agency that would work alongside a companion international body, a top executive tells me. Why it matters: The proposal — which Altman unveiled to world leaders Monday on the sidelines of the G20 summit in Doral, Fla. — brings new specificity to ideas AI moguls floated this summer . OpenAI tells me the twin organizations' mission would be to make sure \"people around the world can benefit from AI while remaining in control of it.\" At the G20, and at the leaders' black-tie dinner last night at Mar-a-Lago, Altman \"delivered an urgent message that the U.S. federal government must lead and move with urgency on regulating AI,\" says Chris Lehane, OpenAI's chief global affairs officer. Lehane, who's at the G20 , told me: \"AI should advance only as fast as people can control it. We believe the United States would benefit from a new federal agency with a dual mandate: protecting people from serious harms AI could cause, and ensuring that people everywhere can benefit from it.\" The big message Altman and Brockman will deliver in D.C. today is: \"The U.S. can lead the way here, bringing countries together around common safety standards.\" OpenAI published a blog post Monday from Head of Alignment Kai Chen, \"Preserving human understanding in the age of superintelligence,\" saying: \"We are not pursuing full recursive self-improvement\" (AI building AI). How it would work: Lehane said the federal agency would ... Set \"clear limits on the capabilities of the most powerful AI systems, with safety checkpoints for advancing beyond them.\" Inspect AI development directly or through independent experts. Require companies that can't meet its standards to \"address the risks before moving ahead.\" Between the lines: The OpenAI leaders' pitch follows a string of warnings to Washington from some of the most powerful people in business. Last week, JPMorgan Chase CEO Jamie Dimon and Microsoft President Brad Smith told lawmakers in a closed-door briefing that AI-enabled cyberattacks could disrupt critical infrastructure, including banks. On Sunday, Smith called a wave of cyberattacks on Australia a \" perfect storm \" on Fox News, and urged the new Congress to pass an AI safety law in the first half of 2027. The same day, Anthropic CEO Dario Amodei told CBS' \"60 Minutes\" that AI that helps build better AI needs \"a circuit breaker\" and \"a speed limit.\" Zoom in: Altman told Axios in September that it's \"very hard to get Congress to do big things.\" So OpenAI is also looking to the states, starting with its headquarters. \"For our part, OpenAI won't wait for federal action and will work with California and other states in the meantime,\" Lehane says. SB 27 , introduced last week in California, would cap the share of computing power the biggest AI developers use for research and development. California Gov. Gavin Newsom (D) signed an executive order Friday directing state agencies to prepare for tougher AI laws, including guidelines for emergency shutdowns of dangerous models. Amodei, whose company is also based in California, told \"60 Minutes\" that \"fundamentally we like the idea behind these bills,\" though Anthropic hasn't decided which provisions it supports. Disclosure: Axios has a content licensing and technology agreement with OpenAI, emphasizing expanding local news coverage . Go deeper ... \"AI leaders beg: Stop us, please!\"",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The proposal — which Altman unveiled to world leaders Monday on the sidelines of",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The proposal — which Altman unveiled to world leaders Monday on the sidelines of the G20 summit in Doral, Fla. — brings new specificity to ideas AI moguls floated this summer . OpenAI tells me the twin organizations' mission would be to mak",
+      "source": "Axios — Exclusive: OpenAI pitches new federal, global AI agencies (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Altman told Axios in September that it's \"very hard to get Congress to do big th",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Altman told Axios in September that it's \"very hard to get Congress to do big things.\" So OpenAI is also looking to the states, starting with its headquarters. \"For our part, OpenAI won't wait for federal action and will work with Californi",
+      "source": "Axios — Exclusive: OpenAI pitches new federal, global AI agencies (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: The OpenAI leaders' pitch follows a string of warnings to Washington from some o",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: The OpenAI leaders' pitch follows a string of warnings to Washington from some of the most powerful people in business. Last week, JPMorgan Chase CEO Jamie Dimon and Microsoft President Brad Smith told lawmakers in a closed-door briefing th",
+      "source": "Axios — Exclusive: OpenAI pitches new federal, global AI agencies (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-16T03:16:59+00:00"
+}

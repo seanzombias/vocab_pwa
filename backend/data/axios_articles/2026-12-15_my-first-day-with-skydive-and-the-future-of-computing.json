@@ -1,0 +1,33 @@
+{
+  "title": "My first day with Skydive — and the future of computing",
+  "url": "https://www.axios.com/2026/12/15/openai-skydive-review-future-computing",
+  "pub_date": "2026-12-15",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — My first day with Skydive — and the future of computing (2026-12-15)",
+  "body": "Imagine going through your workday without touching a keyboard or mouse. Until Monday, I'd never seriously considered the possibility. And yet, I'm writing this article entirely by dictating some words, having AI compose others and telling my computer what I want it to do. I'm also recording my screen so my colleagues can see how it all works. Why it matters: As I wrote Monday , OpenAI's new Skydive feature offers a glimpse of a fundamentally different way of interacting with computers. After spending a day actually using it, I immediately saw it as a new form of working and the start of a new era in computing. Judging by the gobsmacked reactions flooding X, I'm far from the only one feeling the ground shift. As some people noted, it does indeed move at the speed of thought. The first time I tried ChatGPT, it felt \"scary good.\" Skydive feels scary good, too. My first day: I started small, sending a couple of emails and texts. Then I had Skydive add my son's high school audition to my calendar and share some early impressions with colleagues in Slack. I moved on to booking a dental appointment through Zocdoc, something I'd been procrastinating. When a colleague published a story we'd jointly written about Apple , I had Skydive grab the link and helped compose a series of tweets promoting the article. As the afternoon wore on, I got more ambitious, having Skydive look up the newly released Golden State Valkyries schedule and add the games to my calendar, in Pacific time and distinguishing between home and road games. What shocked me (and my editor) : I wrote this entire column without ever touching a keyboard or mouse, a first. My editor almost did the entire edit with Skydive as well. Skydive is remarkably adept at figuring out whether I'm dictating specific words, asking it to take an action or simply talking to someone nearby. It is so fast that we barely had time to read the information it looked up at our request. We felt positively geriatric. My editor repeatedly called it \"Skydance,\" a misnomer no doubt tied to his interest in the Ellison family's new media company . The program corrected it to Skydive every time without asking. What surprised us: After hours of talking to a machine to do our jobs instead of typing, we were both parched, a little fatigued from having to write primarily through dictation rather than with a keyboard. It led to some reflection on just how much writing involves typing, how thoughts come together through the slow production of the written word, and whether decent writing can really exist at the speed of thought. We have grown used to AI making mistakes, being clumsy, or not quite picking up on our meaning or following our instructions. The error rate for Skydive struck us both as remarkably low. Ina's thought bubble: I felt considerably more comfortable watching AI run around my computer doing things than giving an AI agent blanket permission to make changes on my behalf, though others might feel differently. It helps that OpenAI says it isn't storing the underlying audio or video or using it to train its models. I also moved seamlessly between my personal and work accounts in Gmail and ChatGPT — something that's often tricky with other AI tools. Ironically, among the few times I needed to touch my keyboard were to check how much of my Skydive usage allowance I'd consumed and to relaunch Skydive itself. The home front: I also showed off Skydive to my partner, AJ, and a close family friend. AJ immediately saw the potential for people with disabilities , though what he really wants AI to do is cook for him or fold the laundry. Our friend could already envision using it in her operations management work, having Skydive look things up or add deadlines to her calendar while she was thinking about them. Yes, but: One of my biggest worries is how much patience AJ will have for me talking to my devices even more than I already do. I'm lucky I don't work in an office, where this could be an issue for colleagues. But I can see it becoming a problem during family time. He's already started closing the door to our bedroom/my office so he doesn't have to hear me. Among the things I'll be looking at longer term is how much running Skydive throughout the day affects my laptop's battery life. The most telling thing: I found myself reaching for my phone less often. And after just a few hours with Skydive, ordinary dictation on my iPhone was already starting to feel antiquated. I didn't want to tell my phone what to type. I wanted to tell it what to do. Disclosure: Axios has a content licensing and technology agreement with OpenAI, emphasizing expanding local news coverage .",
+  "vocab_count": 1,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: As I wrote Monday , OpenAI's new Skydive feature offers a glimpse of a fundament",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: As I wrote Monday , OpenAI's new Skydive feature offers a glimpse of a fundamentally different way of interacting with computers. After spending a day actually using it, I immediately saw it as a new form of working and the start of a new e",
+      "source": "Axios — My first day with Skydive — and the future of computing (2026-12-15)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-16T03:16:59+00:00"
+}
