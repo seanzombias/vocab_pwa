@@ -1,0 +1,85 @@
+{
+  "title": "Shredded documents and silent conversations: Inside AI's age of exposure",
+  "url": "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy",
+  "pub_date": "2026-12-17",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+  "body": "OpenAI's latest model is lighting up social media with its apparent ability to reconstruct shredded documents, read lips and deduce passcodes from hand movements — exposing a world of secrets hidden in plain sight. Why it matters: At a time of deepening public anxiety about AI, the demonstrations offer a chilling glimpse of how advances celebrated in Silicon Valley could wind up eroding the most intimate boundaries of private life. Even people who have never used AI are increasingly exposed to its risks, as the technology grows more adept at extracting sensitive information from everyday data. Between the lines: An emerging digital panopticon is feeding on the detritus of everyday life — our photographs, our videos, our digital footprints. Even the past has become vulnerable to AI-enabled surveillance: Footage captured decades ago could yield new information that was impossible to extract at the time. In the meantime, the proliferation of camera-equipped glasses, autonomous vehicles and networked surveillance systems is expanding that archive by the day. Catch up quick: In the days since OpenAI released its most powerful model, GPT-6.3 Astra , users have been probing its extraordinary ability to interpret the physical world. Stanford student Thijs Simonian said Astra reconstructed four documents he'd fed through a cross-cut shredder — including a mock Social Security card — in just 20 minutes of processing time. AI benchmarking startup Intelligence said Astra identified four of five phone PINs within 10 guesses by analyzing videos that showed people inputting the codes while the screens were concealed. In another viral experiment , Astra appeared to decipher a handwritten sentence from the writer's hand movements and the sound of his pen scratching against paper, without ever seeing the page. Users have also deployed Astra in attempts to read the lips of world leaders , professional athletes and unsuspecting spectators caught on camera. The accuracy of those transcriptions remains unverified , raising a separate set of concerns about AI attributing words to people that they may never have uttered. The big picture: Many of these techniques have been the subject of academic research for years. What's changed is how AI is democratizing forms of surveillance that historically required the resources and expertise of nation-states. Researchers demonstrated this summer how AI could unmask anonymous internet users by piecing together clues scattered across their posts, automating investigative work that would take humans hours. Commercially available AI models can determine where photographs were taken from visual clues alone, even after location metadata has been stripped away. Two Harvard students showed in 2024 how Meta smart glasses, combined with publicly available software, could reveal the names, home addresses and other personal details of strangers in real time. Zoom out: AI capabilities are improving at a breathtaking pace, yet most Americans are growing more pessimistic about how the technology will actually affect their lives. Breakthroughs in mathematics have raised fears about the security of the encryption underpinning the digital economy. Advances in coding are arming cybercriminals with increasingly sophisticated tools. The prospect of AI-driven gains in productivity is accompanied by growing anxiety about job security , particularly among young Americans entering the workforce. By the numbers: 72% of Americans believe AI is advancing too quickly, up from 63% in February, according to a Pew Research Center survey published last week. An Economist/YouGov poll conducted over the weekend found 52% of Americans are seriously concerned about the prospect of AI taking over the world and believe regulation is necessary. The bottom line: The benefits of AI are often presented as opportunities for individuals to embrace. Its risks are increasingly imposed on people regardless of whether they choose to participate.",
+  "vocab_count": 5,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: At a time of deepening public anxiety about AI, the demonstrations offer a chill",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: At a time of deepening public anxiety about AI, the demonstrations offer a chilling glimpse of how advances celebrated in Silicon Valley could wind up eroding the most intimate boundaries of private life. Even people who have never used AI ",
+      "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Catch up quick",
+      "phrase": "Catch up quick: In the days since OpenAI released its most powerful model, GPT-6.3 Astra , users",
+      "meaning": "Axios 专栏固定用语：Catch up quick",
+      "sentence": "Catch up quick: In the days since OpenAI released its most powerful model, GPT-6.3 Astra , users have been probing its extraordinary ability to interpret the physical world. Stanford student Thijs Simonian said Astra reconstructed four documents he'd fed t",
+      "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom out",
+      "phrase": "Zoom out: AI capabilities are improving at a breathtaking pace, yet most Americans are gro",
+      "meaning": "Axios 专栏固定用语：Zoom out",
+      "sentence": "Zoom out: AI capabilities are improving at a breathtaking pace, yet most Americans are growing more pessimistic about how the technology will actually affect their lives. Breakthroughs in mathematics have raised fears about the security of the encryp",
+      "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: An emerging digital panopticon is feeding on the detritus of everyday life — our",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: An emerging digital panopticon is feeding on the detritus of everyday life — our photographs, our videos, our digital footprints. Even the past has become vulnerable to AI-enabled surveillance: Footage captured decades ago could yield new i",
+      "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: The benefits of AI are often presented as opportunities for individuals to embra",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: The benefits of AI are often presented as opportunities for individuals to embrace. Its risks are increasingly imposed on people regardless of whether they choose to participate.",
+      "source": "Axios — Shredded documents and silent conversations: Inside AI's age of exposure (2026-12-17)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-17T14:42:13+00:00"
+}
