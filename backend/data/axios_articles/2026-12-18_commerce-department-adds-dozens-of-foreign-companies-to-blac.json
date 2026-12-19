@@ -1,0 +1,50 @@
+{
+  "title": "Commerce Department adds dozens of foreign companies to blacklist",
+  "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+  "pub_date": "2026-12-18",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Commerce Department adds dozens of foreign companies to blacklist (2026-12-18)",
+  "body": "The Commerce Department took steps on Friday to impose sweeping export restrictions on 47 foreign entities, signaling a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts. Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Megaspeed from allegedly smuggling AI chips to China. Zoom in: The department added the additional organizations to its Entity List, which legally blocks them from getting products like Nvidia's most advanced AI chips from the U.S. without a license. The additions include Megaspeed's business in Indonesia. Megaspeed has not responded to requests for comment. \"These additions are being made because of the significant risk of these entities being or becoming involved in the diversion of advanced computing commodities to end uses and end users of concern,\" the Commerce Department's Bureau of Industry and Security said in a notice filed in the Federal Register . Friction point: During Thursday's hearing, senators blasted Lutnick for previously failing to add Megaspeed and other firms to the Entity List. \"By keeping Megaspeed off the entity list and by keeping this quiet, you failed to sound the alarm to everyone else, to other companies, to the stock market, to investors, to other people within government that should be actually looking at Megaspeed,\" Sen. Ruben Gallego (D-Ariz.) said during the hearing. Lutnick argued that the Entity List was no different than Nvidia adding Megaspeed to its do-not-sell list — which happened sometime in 2025 — saying the two actions have \"the exact same effect.\" But Sen. Katie Britt (R-Ala.) told Lutnick that it's not the same — with the difference that companies placed on the Entity List would not be able to buy products from other companies too. The bottom line: Expect more aggressive use of the blacklist going forward amid bipartisan pressure to prevent China's military from accessing advanced American technology.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Megaspeed from allegedly smuggling AI chips to China.",
+      "source": "Axios — Commerce Department adds dozens of foreign companies to blacklist (2026-12-18)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: The department added the additional organizations to its Entity List, which lega",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: The department added the additional organizations to its Entity List, which legally blocks them from getting products like Nvidia's most advanced AI chips from the U.S. without a license. The additions include Megaspeed's business in Indone",
+      "source": "Axios — Commerce Department adds dozens of foreign companies to blacklist (2026-12-18)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Expect more aggressive use of the blacklist going forward amid bipartisan pressu",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Expect more aggressive use of the blacklist going forward amid bipartisan pressure to prevent China's military from accessing advanced American technology.",
+      "source": "Axios — Commerce Department adds dozens of foreign companies to blacklist (2026-12-18)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-19T13:40:12+00:00"
+}
