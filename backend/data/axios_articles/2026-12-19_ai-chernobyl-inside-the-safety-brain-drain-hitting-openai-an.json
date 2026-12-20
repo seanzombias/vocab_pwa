@@ -1,0 +1,85 @@
+{
+  "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+  "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+  "pub_date": "2026-12-19",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+  "body": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned of an \"AI Chernobyl.\" Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found that 10 resigned and cited explicit safety or governance concerns, eight left to pursue independent safety work and three OpenAI staffers were fired in disputed terminations. Three didn't publicly give a reason for leaving. What's new: Neel Nanda, who led DeepMind's \"interpretability\" team, which is focused on understanding models and designing ways to keep them safe, said such tools aren't set to catch dangerous behavior in time. He plans to join an outside independent safety evaluator. What they're saying: \"I don't think the field is on track to solve AI safety or interpretability in time,\" Nanda said Friday on X. \"AI is going too fast,\" he said in the post. \"We urgently need to slow AI development and speed up safety. I'm shifting focus to buying us time.\" In a column for The Guardian, Nanda made clear he wasn't leaving due to misconduct at Google and pushed back against a \"doomer\" label. Zoom in: Dozens of employees at the three top U.S. AI companies have left since June, according to the Axios analysis, but at least 24 involved in top safety and ethics work have left. At Anthropic: Researcher Jacob Coxon resigned in September and brought global attention to AI safety fears. Joe Benton, who worked on scalable oversight, followed and said top AI companies aren't investing enough in safety. Technical staffer Gavin Weinberg earlier this month cited the pace of AI research automation in writing about his departure. At Google's DeepMind: In addition to Nanda, interpretability engineer Bilal Chughtai and safety researcher Josh Engels also left and warned in September of advancing AI capabilities. Others left due to concerns about a Pentagon deal and the pace of chip-making. At OpenAI: David Robinson, who worked on safety transparency, resigned in October, calling out what he saw as the company's trial-and-error culture. Three safety staffers were also fired that month. OpenAI said the terminations were due to mishandling sensitive information, but the three pushed back and said it was due to their safety advocacy. Catch up quick: The exits have come as Axios has documented growing alarm over the increasing power of leading AI models in Silicon Valley, Wall Street and Washington. Inside the companie s: Axios revealed that employees close to top AI work no longer believe their most powerful internal models can be safely released. Axios reporting also disclosed thousands of security incidents and fierce debate about human control of AI and \"free will. \" On Wall Street : Reporting on AI agents operating with unauthorized access to bank accounts rattled financial institutions, where executives are bracing for AI catastrophe. Axios also reported that Skydive, a new OpenAI product, is capable of navigating online banking portals and making transfers with little human involvement. In Washington and the courts : Those warnings have spurred calls from lawmakers for new AI safety restrictions, and national security officials have moved toward a \"soft nationalization\" of frontier AI . Several lawsuits have also sought to stop training of new models . The bottom line: AI safety researchers are heading for the exits, and most of them have said the same thing: Frontier AI systems are too powerful to release and are set to far outrun any effort to make them safe. Even training new models, or continuing work on AI research that could speed up automation, is far too dangerous, these researchers say.",
+  "vocab_count": 5,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Ax",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The departures from OpenAI, Anthropic and Google point to a troubling reality Axios has documented for months: frontier AI is racing far ahead of the industry's ability to understand or control it. Who's leaving: An Axios analysis found tha",
+      "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Catch up quick",
+      "phrase": "Catch up quick: The exits have come as Axios has documented growing alarm over the increasing po",
+      "meaning": "Axios 专栏固定用语：Catch up quick",
+      "sentence": "Catch up quick: The exits have come as Axios has documented growing alarm over the increasing power of leading AI models in Silicon Valley, Wall Street and Washington. Inside the companie s: Axios revealed that employees close to top AI work no longer beli",
+      "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Dozens of employees at the three top U.S. AI companies have left since June, acc",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Dozens of employees at the three top U.S. AI companies have left since June, according to the Axios analysis, but at least 24 involved in top safety and ethics work have left. At Anthropic: Researcher Jacob Coxon resigned in September and b",
+      "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"I don't think the field is on track to solve AI safety or interpretability in t",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"I don't think the field is on track to solve AI safety or interpretability in time,\" Nanda said Friday on X. \"AI is going too fast,\" he said in the post. \"We urgently need to slow AI development and speed up safety. I'm shifting focus to b",
+      "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: AI safety researchers are heading for the exits, and most of them have said the",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: AI safety researchers are heading for the exits, and most of them have said the same thing: Frontier AI systems are too powerful to release and are set to far outrun any effort to make them safe. Even training new models, or continuing work",
+      "source": "Axios — \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-20T13:52:35+00:00"
+}

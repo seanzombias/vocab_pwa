@@ -1,0 +1,98 @@
+{
+  "title": "The security nightmare hiding inside OpenAI's Skydive",
+  "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+  "pub_date": "2026-12-19",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+  "body": "OpenAI's Skydive has left early users (including me) in awe of how effortlessly it takes control of their computers and work. It has also handed security teams a brand new AI nightmare. Rather than showing up at your bank or employer as an AI employee asking for access, Skydive shows up as you. In Axios tests, it navigated an online banking portal, bought products on Amazon and accessed New York Times articles, gliding through websites that have fought to curb bot activity. Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites you use every day — poses a significant security challenge for institutions trying to control what AI can see and do. How it works: Many AI agents are like personal assistants who need their own employee badge and permission to enter certain rooms. Some online spaces keep bots out by default, but those measures don't work on Skydive. Skydive is more like having an assistant sitting at your desk , seeing what you see and using the doors you've already unlocked. It can do much of what you can do, often considerably faster. And to much of the outside world, it may look just like you. The big picture: That's highly problematic for two groups. Employers: Skydive can easily move between personal and professional applications, potentially mixing information that companies have worked hard to keep separate. And employees using personal ChatGPT accounts could give AI access to sensitive corporate information without ever deliberately uploading a company document. Online businesses: Banks, retailers and others that want to limit what AI agents can do on their websites — or simply know when they're dealing with one — may find that considerably harder. What they're saying: \"Security and compliance teams now have to untangle what an employee decided to do from what an AI agent did under that employee's account,\" said Ron Williams, founder and CEO of AI security company Kindo. Hands-on test: I gave Skydive two tasks involving money — transferring $50 from my checking account to my savings account and finding and buying some 2026 WNBA Prizm basketball cards. In the first instance, Skydive told me I would need to both log in to my bank and submit the transfer myself, though it could handle the steps in between. In the second, Skydive comparison-shopped across several retailers before finding the best deal at sporting goods retailer Scheels. It asked my permission before sharing my saved contact information and flagged both the shipping costs and the fact that the cards couldn't be returned before asking whether I wanted to proceed. In additional Axios testing, a colleague was able to use Skydive to send money to a child from inside Bank of America's website, order a cord from Amazon and navigate New York Times stories, activities that might trip up some existing agents due to restrictions those companies have in place. The good news: The tests triggered OpenAI's safeguards at various points, including requiring users to log in on their own. Amazon also sought confirmation that a human was present before Skydive could proceed. Yes, but: Who gets to decide where those guardrails are placed? In my tests, it was OpenAI making those decisions — not my bank, the retailer, my employer or even me. Between the lines: Much of the work underway to make AI agents more secure involves giving them their own identities, limiting what they're allowed to do and tracking their actions. Visa, Mastercard and Cloudflare, for example, have been working on ways for online merchants to identify and establish trust with AI shopping agents. Such efforts become more complicated if AI agents don't announce their presence. The intrigue: An AI with access to much of your digital life could also be an attractive target for hackers. Malicious instructions buried in a web page or email could potentially trick an AI into sharing sensitive information from an entirely different application. Zoom in: Some security concerns are already beginning to surface as more people use Skydive. Researchers at Virginia Tech and elsewhere demonstrated that audio played over a video call could get Skydive to open a website without the computer's owner issuing a command. ZDNET journalist David Gewirtz reported that when he asked Skydive to correct an article, it made the changes and published them without first giving him a chance to review them. OpenAI also confirmed to VentureBeat that Skydive can see content in other visible windows, not just the application a person is working in, and doesn't currently offer a way to exclude individual apps from its view. The other side: OpenAI has built a new set of security checks that operate in real time. Skydive also pauses before taking certain sensitive actions, and users can interrupt it at any time. But that leaves employers and online businesses with questions about how much control they can exercise themselves, rather than relying on OpenAI's safeguards. And the speed that makes Skydive so impressive also raises questions about how closely humans can realistically monitor its actions. The bottom line: Businesses have spent decades building systems to establish that you are who you say you are. Now they may need to figure out whether it's actually you at the keyboard.",
+  "vocab_count": 6,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The very thing that makes Skydive so powerful — its ability to move freely among the apps and websites you use every day — poses a significant security challenge for institutions trying to control what AI can see and do. How it works: Many ",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: Some security concerns are already beginning to surface as more people use Skydi",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: Some security concerns are already beginning to surface as more people use Skydive. Researchers at Virginia Tech and elsewhere demonstrated that audio played over a video call could get Skydive to open a website without the computer's owner",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: An AI with access to much of your digital life could also be an attractive targe",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: An AI with access to much of your digital life could also be an attractive target for hackers. Malicious instructions buried in a web page or email could potentially trick an AI into sharing sensitive information from an entirely different ",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: Much of the work underway to make AI agents more secure involves giving them the",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: Much of the work underway to make AI agents more secure involves giving them their own identities, limiting what they're allowed to do and tracking their actions. Visa, Mastercard and Cloudflare, for example, have been working on ways for o",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Security and compliance teams now have to untangle what an employee decided to",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Security and compliance teams now have to untangle what an employee decided to do from what an AI agent did under that employee's account,\" said Ron Williams, founder and CEO of AI security company Kindo. Hands-on test: I gave Skydive two ",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Businesses have spent decades building systems to establish that you are who you",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Businesses have spent decades building systems to establish that you are who you say you are. Now they may need to figure out whether it's actually you at the keyboard.",
+      "source": "Axios — The security nightmare hiding inside OpenAI's Skydive (2026-12-19)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-20T13:52:35+00:00"
+}
