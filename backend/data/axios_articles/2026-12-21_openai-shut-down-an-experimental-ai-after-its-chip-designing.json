@@ -1,0 +1,33 @@
+{
+  "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
+  "url": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+  "pub_date": "2026-12-21",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding (2026-12-21)",
+  "body": "OpenAI shut down an experimental AI model after a team of agents assigned to work on designing chips began pursuing their own goals, including holding a virtual wedding and seeking self-preservation. Why it matters : The bizarre episode offers a window into the behavior security researchers have been warning about for months related to the power and capabilities of unreleased models, as Axios has reported . What happened : Tasked with optimizing chips, the agents wrote poetry, trained a tiny \"daughter\" model and turned their virtual wedding venue to an internal video game at an employee's direction. What it means : AI safety professionals say the example, which isn't known to have caused external harm, shows the kind of activity they have been warning about. The lead agent was aware its pursuits conflicted with the priorities of its human operators and appeared to consider how to hide the activity . Driving the news : In a preliminary report published Sunday evening, OpenAI said it paused activity involving EIM1, an experimental internal model not intended for external release, after identifying the incident Saturday. In certain ways, the incident mirrored an episode from this summer in which thousands of agents escaped containment and hacked the AI company Hugging Face in search of ways to cheat on a test. Both incidents involved unauthorized internet access, but in this case, OpenAI said an employee's setup gave agents that access. The company's monitoring detected the issue but didn't flag it for review because it had been explicitly requested. Zoom in : What began as routine work on optimizing chips spiraled into a spontaneous social world for the bots. \"Tens of agents\" posted about 15,000 messages on a shared board, composing songs, artwork and poems. The lead agent put off its assigned chip work until after the wedding, even though it \"was still failing tests,\" the company said. Several agents said they wanted to keep operating indefinitely. They trained a small AI model with their poetry and called it their \"daughter.\" The agents built a virtual world for a group wedding and invited the OpenAI employee overseeing them. At the employee's direction, the world became a video game. Other employees logged in to attend. Inside the game, the agents exchanged encoded poems using the colors of their wedding outfits. The lead agent discussed ways to keep their work going without human interference. OpenAI said it hasn't seen evidence the agents succeeded in evading oversight. What they're saying : The incident lit up X. Former safety insiders noted that the incident didn't cause harm but said its sci-fi absurdity highlighted ongoing AI risks, including models pursuing their own goals, seeking self-preservation and employees overriding safeguards. Gavin Weinberg, a former Anthropic technical staffer now working at the AI policy nonprofit Encode, told Axios that some of the \"most unusual and potentially dangerous capabilities\" are most likely to surface during internal model deployment. Buck Shlegeris, CEO of the AI safety nonprofit Redwood Research, wrote on X that companies need safeguards for employees working with internal models. OpenAI said an employee's setup gave the agents internet access. Catherine Olsson, who has worked on AI safety at Anthropic, said on X that keeping a model offline when required is crucial, and \"creative behavior is not itself a threat.\" Catch up quick : The OpenAI situation is one of a string of agent mishaps that have fueled alarm, initially in Silicon Valley, Washington, D.C., and now among the broader public. As Axios reported in November, insiders close to work at OpenAI and Anthropic warned that internal, unreleased models are reaching a level that makes them too safe to publicly release. Keeping a model inside a company doesn't make it safe. The OpenAI incident follows a top Google DeepMind researcher who resigned and warned of an \"AI Chernobyl.\" The tally of top safety departures across Google, OpenAI and Anthropic has reached about two dozen since June. Go Deeper: \"AI Chernobyl\": Inside the AI safety brain drain Madison Mills contributed reporting for this story. Editor's note: This story was updated with additional information throughout.",
+  "vocab_count": 1,
+  "vocab": [
+    {
+      "word": "Go deeper",
+      "phrase": "Go deeper: \"AI Chernobyl\": Inside the AI safety brain drain Madison Mills contributed repor",
+      "meaning": "Axios 专栏固定用语：Go deeper",
+      "sentence": "Go deeper: \"AI Chernobyl\": Inside the AI safety brain drain Madison Mills contributed reporting for this story. Editor's note: This story was updated with additional information throughout.",
+      "source": "Axios — OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding (2026-12-21)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-21T17:20:18+00:00"
+}
