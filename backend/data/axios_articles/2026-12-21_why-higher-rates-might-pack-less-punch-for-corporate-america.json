@@ -1,0 +1,46 @@
+{
+  "title": "Why higher rates might pack less punch for corporate America",
+  "url": "https://www.axios.com/2026/12/21/interest-rates-corporate-america",
+  "pub_date": "2026-12-21",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Why higher rates might pack less punch for corporate America (2026-12-21)",
+  "body": "In theory, higher interest rates should make debt more expensive for corporate America, curbing businesses' appetite to invest and hire in ways that would help cool demand across the economy. In practice, businesses have an unusually powerful shield against the Federal Reserve's rate hikes right now — thanks in part to cheap debt locked in years ago. Why it matters: One major mechanism through which the Fed's rate hikes slow the economy may be less powerful than usual. The Fed raises short-term interest rates, which generally pushes up the cost of new borrowing for businesses. Companies are \"in exceptional health with historically low debt-servicing costs and extraordinarily low debt levels relative to global peers, two key advantages in an environment of global monetary tightening that should help sustain near-term U.S. economic outperformance,\" SMBC economist Troy Ludtka wrote in a client note Monday morning. Net interest payments among U.S. nonfinancials are roughly 11% of their profits — the lowest share since 1967 — according to SMBC's analysis. Corporate debt amounts to less than half of U.S. GDP, compared with roughly 70% in Britain and Canada and more than 140% in Japan and the eurozone, SMBC says. What to watch: Whether higher borrowing costs rein in AI companies and their infrastructure partners. At least so far, that does not appear to be the case. The Financial Times reported last week that an Anthropic data center partner issued bonds at a 10% interest rate, with the AI giant agreeing to absorb some of the additional borrowing costs. The tech giants leading the AI buildout have huge financial cushions: Even if they refinanced existing debt at today's higher rates, the largest cloud computing firms would earn more than 35 times the amount needed to cover interest payments, Guggenheim estimated earlier this month. That calculation does not account for new borrowing or other AI-related financial commitments, both of which could erode that cushion. The bottom line: Corporate America's insulation from higher interest rates helped explain the economy's resilience during the 2022-2023 Fed tightening cycle. That protection remains intact now.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: One major mechanism through which the Fed's rate hikes slow the economy may be l",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: One major mechanism through which the Fed's rate hikes slow the economy may be less powerful than usual. The Fed raises short-term interest rates, which generally pushes up the cost of new borrowing for businesses. Companies are \"in excepti",
+      "source": "Axios — Why higher rates might pack less punch for corporate America (2026-12-21)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Corporate America's insulation from higher interest rates helped explain the eco",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Corporate America's insulation from higher interest rates helped explain the economy's resilience during the 2022-2023 Fed tightening cycle. That protection remains intact now.",
+      "source": "Axios — Why higher rates might pack less punch for corporate America (2026-12-21)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-22T15:22:05+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "House sends China chip sales crackdown to Trump's desk",
+  "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+  "pub_date": "2026-12-21",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — House sends China chip sales crackdown to Trump's desk (2026-12-21)",
+  "body": "The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously passed it early Sunday morning. The package now heads to President Trump's desk for his signature. The big picture: The legislation follows weeks of bipartisan scrutiny of Nvidia over allegations that its advanced AI chips ended up in China despite U.S. export restrictions. The episode has exposed tensions between President Trump, who has been a vocal supporter of Nvidia CEO Jensen Huang, and Republicans concerned about national security implications. The package's passage also comes less than a week after Commerce Secretary Howard Lutnick faced criticism from senators over his department's enforcement of export controls during testimony before the Senate Banking Committee. Zoom in: The legislative package, titled the Export Controls Modernization Act, would tighten restrictions on sales of advanced AI chips and increase congressional oversight of the Commerce Department's licensing decisions. It contains several measures contained in the stalled National Defense Authorization Act , including AI OVERWATCH, the MATCH Act and the Chip Security Act.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously pas",
+      "source": "Axios — House sends China chip sales crackdown to Trump's desk (2026-12-21)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: The legislative package, titled the Export Controls Modernization Act, would tig",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: The legislative package, titled the Export Controls Modernization Act, would tighten restrictions on sales of advanced AI chips and increase congressional oversight of the Commerce Department's licensing decisions. It contains several measu",
+      "source": "Axios — House sends China chip sales crackdown to Trump's desk (2026-12-21)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-22T15:22:05+00:00"
+}
