@@ -1,0 +1,85 @@
+{
+  "title": "Trump bets old laws can contain new AI threats",
+  "url": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+  "pub_date": "2026-12-22",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+  "body": "President Trump's AI task force called on federal agencies to use laws already on the books to address the dangers of artificial intelligence, even as pressure mounts on Washington to pass new laws. Why it matters: AI has made it easier to steal Americans' money , exploit their children and attack critical infrastructure . It also raises a harder legal question: How do you hold people and corporations accountable when autonomous machines cause harm on their own ? The administration's new memo catalogs dozens of existing enforcement powers but imposes no new safety requirements on the companies developing the technology. Driving the news: The White House's Super Intelligence Force urged federal agencies to work together to enforce existing laws and consider whether new rules are needed, in a memo first reported by the Associated Press . The task force identifies four broad categories of threats: harm to children and families, financial crimes, cyberattacks and threats to national security. It told agencies to dedicate enough staff and resources to tackle those threats but didn't spell out how much money or manpower the government will devote. Catch up quick: AI safety fears gone mainstream, most recently with Timothée Chalamet's SNL plea for AI guardrails because \"we don't all want to f--king die.\" OpenAI's GPT-6.3 Astra model sparked awe and alarm with apparent abilities to read lips, reconstruct shredded documents and identify passwords. Days later, OpenAI shut down an experimental model after chip-design agents threw a virtual wedding and trained a \"daughter.\" Dire warnings from AI pros have also played a role. About two dozen top safety execs and researchers have left Google, OpenAI and Anthropic since June. Insiders told Axios some internal models may be too powerful to release . Last week, a Google researcher warned of an \"AI Chernobyl.\" What's inside: The task force gave examples of what federal agencies could already do: The Federal Trade Commission could go after companies that mislead people about what their AI products can do or how safe they are, collect children's data without parental permission, or trick customers into paying for subscriptions. The Justice Department could prosecute people who use AI to steal identities, sexually exploit children, stalk people or steal taxpayer dollars. Other agencies could recall unsafe self-driving cars, regulate AI-powered medical devices and crack down on illegal robocalls that use AI voices . Case in point: Google agreed this month to pay $1 billion to settle FTC allegations that it turned on AI chatbot features for children under 13 without parents' permission. The case hinges in part on a children's privacy law Congress passed in 1998. The intrigue: It's somewhat straightforward to prosecute someone who uses AI to commit a crime. It's trickier to prosecute the company that built the AI if the technology breaks the law on its own. Prosecutors could look at whether companies knew their AI systems were being used to commit crimes and failed to intervene, the memo says. But if an AI system does something illegal that no one saw coming, federal prosecutors may have no one they can charge, the Congressional Research Service concluded in October. Friction point: Even as the Trump administration considers whether new AI rules are needed, it's fighting efforts by states to write their own . Trump last year ordered the Justice Department to challenge state AI laws . The department in April joined Elon Musk's xAI in challenging a Colorado law meant to prevent AI from discriminating against people. Colorado later scaled back the law. The big picture: Americans are far more worried about Washington doing too little than too much to regulate AI, according to a December Pew Research Center survey . 72% say AI is advancing too quickly, up from 63% in February. 42% think it's extremely or very likely AI will cause major harm to humans in the next 20 years. State of play: Democrats plan to make AI safety a priority when they take control of Congress in January, and a growing number of Republicans want more safeguards, too. House Democrats last week unveiled an AI Bill of Rights calling for mandatory safety reviews before the most powerful AI models are released. Sens. Josh Hawley (R-Mo.) and Chris Murphy (D-Conn.) are pushing a bill that would make it easier to hold AI companies legally responsible when their systems hack into other people's computers. The bottom line: There's no shortage of laws governing what Americans can do with AI. There's much less agreement on what AI companies should be required to do before putting the technology in Americans' hands.",
+  "vocab_count": 5,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: AI has made it easier to steal Americans' money , exploit their children and att",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: AI has made it easier to steal Americans' money , exploit their children and attack critical infrastructure . It also raises a harder legal question: How do you hold people and corporations accountable when autonomous machines cause harm on",
+      "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The White House's Super Intelligence Force urged federal agencies to work togeth",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The White House's Super Intelligence Force urged federal agencies to work together to enforce existing laws and consider whether new rules are needed, in a memo first reported by the Associated Press . The task force identifies four broad c",
+      "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Catch up quick",
+      "phrase": "Catch up quick: AI safety fears gone mainstream, most recently with Timothée Chalamet's SNL plea",
+      "meaning": "Axios 专栏固定用语：Catch up quick",
+      "sentence": "Catch up quick: AI safety fears gone mainstream, most recently with Timothée Chalamet's SNL plea for AI guardrails because \"we don't all want to f--king die.\" OpenAI's GPT-6.3 Astra model sparked awe and alarm with apparent abilities to read lips, reconstr",
+      "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: It's somewhat straightforward to prosecute someone who uses AI to commit a crime",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: It's somewhat straightforward to prosecute someone who uses AI to commit a crime. It's trickier to prosecute the company that built the AI if the technology breaks the law on its own. Prosecutors could look at whether companies knew their A",
+      "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: There's no shortage of laws governing what Americans can do with AI. There's muc",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: There's no shortage of laws governing what Americans can do with AI. There's much less agreement on what AI companies should be required to do before putting the technology in Americans' hands.",
+      "source": "Axios — Trump bets old laws can contain new AI threats (2026-12-22)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-23T15:17:43+00:00"
+}

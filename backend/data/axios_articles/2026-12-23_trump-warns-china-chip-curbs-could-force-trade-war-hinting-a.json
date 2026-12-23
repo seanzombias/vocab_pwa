@@ -1,0 +1,50 @@
+{
+  "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+  "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+  "pub_date": "2026-12-23",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — Trump warns China chip curbs could force trade war, hinting at veto (2026-12-23)",
+  "body": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more than enough votes to override a veto, but with the 119th Congress all but done , it's not clear how or when they would. Driving the news: Trump told the Wall Street Journal in an interview Tuesday, and follow-up text message early Wednesday, that the restrictions on chip sales would endanger the economy. The package would \"likely cause a large-scale trade war,\" the paper quoted him as saying. He told the paper the export controls could hurt chip makers' stocks, interfere with deals he negotiated on farm exports — and potentially even spur China to attack Taiwan. \"Be strong , but respectful of China,\" the WSJ quoted Trump saying. Catch up quick: The bill that passed this week tightens licensing rules, requires location verification for chips, and puts additional pressure on allies to restrict exports of chipmaking equipment. The New York Times reported Tuesday that there's been widespread international blowback to the bill — not just from China, but from Europe and Japan, given the pressure on allies to match American export restrictions. A key index of chip stocks fell nearly 5% Tuesday after the bill was passed, and some key chipmakers were down further early Wednesday morning. The other side: Members of Congress framed the legislation as a bipartisan effort to preserve American AI dominance. It was also a reaction to the swirling controversy around Nvidia, whose CEO Jensen Huang was raked over the coals by multiple congressional panels over sales to China and his affair with an alleged Chinese spy. \"Today's legislation is about keeping America's best technology out of the hands of the (Chinese Communist Party),\" Rep. John Moolenaar (R-Mich.), chairman of the Select Committee on China, said Monday. \"It cracks down on chip smuggling efforts like the Megaspeed scandal and puts in place strong licensing rules to prohibit the sale of our best chips.\" What's next: Chinese media have quoted government agencies threatening immediate retaliation if Trump does sign the bill. He has until the end of the year to act.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously th",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more than enough votes to override a veto, but with ",
+      "source": "Axios — Trump warns China chip curbs could force trade war, hinting at veto (2026-12-23)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Trump told the Wall Street Journal in an interview Tuesday, and follow-up text m",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Trump told the Wall Street Journal in an interview Tuesday, and follow-up text message early Wednesday, that the restrictions on chip sales would endanger the economy. The package would \"likely cause a large-scale trade war,\" the paper quot",
+      "source": "Axios — Trump warns China chip curbs could force trade war, hinting at veto (2026-12-23)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Catch up quick",
+      "phrase": "Catch up quick: The bill that passed this week tightens licensing rules, requires location verif",
+      "meaning": "Axios 专栏固定用语：Catch up quick",
+      "sentence": "Catch up quick: The bill that passed this week tightens licensing rules, requires location verification for chips, and puts additional pressure on allies to restrict exports of chipmaking equipment. The New York Times reported Tuesday that there's been wid",
+      "source": "Axios — Trump warns China chip curbs could force trade war, hinting at veto (2026-12-23)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-23T15:17:42+00:00"
+}
