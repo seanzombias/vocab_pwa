@@ -1,0 +1,61 @@
+{
+  "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+  "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+  "pub_date": "2026-12-24",
+  "topics": [
+    "tech"
+  ],
+  "tags": [
+    "tech"
+  ],
+  "source": "Axios — SpaceX admits to throttling Ukraine's Starlink, hampering its defenses (2026-12-24)",
+  "body": "Elon Musk's SpaceX has admitted to throttling the Ukrainian military's Starlink connection, two months after the restrictions were first put in place. Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a private company that disrupted Ukraine's defenses against Russian attacks. What they're saying: SpaceX said it learned in mid-October that Ukraine's Starlink plan could be used for drone warfare, which did \"not conform to the terms of the contract,\" prompting the speed restriction. \"To prevent misuse, SpaceX changed the speed of all Starlink-based communications in Ukraine, setting the default at 80 mph,\" SpaceX's statement said. The \"unauthorized drone use\" was extensive and mostly through retail-purchased terminals, SpaceX said. The contract did not allow for airborne use, the company said. SpaceX said it \"voluntarily\" lifted the 80-mph speed limit \"to protect Ukrainian civilians\" but is maintaining it in Russian-controlled territory to curb offensive drone operations. Zoom in: At the center of the months-long confusion was SpaceX's distinction between its civilian Starlink satellite internet and the U.S. military's Starshield satellites. SpaceX said \"government-owned Starshield satellites\" are the backbone of the military's emerging Space Data Network. The company said \"in discrete, limited cases,\" SpaceX allowed the U.S. government onto the civilian Starlink network under a contract called \"Starshield Roaming.\" The Air Force's Commercial Satellite Communications Office contracted with SpaceX for about 3,500 Starshield Roaming lines for Ukraine, SpaceX said. Driving the news: The revelations come just days after Democrats filed a bill seeking accountability for the Starlink disruptions. SpaceX said it \" fully briefed \" Congress on the incident. Friction point: Todd Harrison, a military space expert with the American Enterprise Institute, said SpaceX's statement shows the company suddenly chose to enforce the contract's restrictions in October. The \"timing and sudden nature of this change and the lack of notice it gave Ukraine suggest [Musk] was using his company and its market position to unilaterally alter U.S. foreign policy,\" he said.",
+  "vocab_count": 4,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: SpaceX's statement on Wednesday provided long-sought insight into a decision by a private company that disrupted Ukraine's defenses against Russian attacks.",
+      "source": "Axios — SpaceX admits to throttling Ukraine's Starlink, hampering its defenses (2026-12-24)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: The revelations come just days after Democrats filed a bill seeking accountabili",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: The revelations come just days after Democrats filed a bill seeking accountability for the Starlink disruptions. SpaceX said it \" fully briefed \" Congress on the incident. Friction point: Todd Harrison, a military space expert with the Amer",
+      "source": "Axios — SpaceX admits to throttling Ukraine's Starlink, hampering its defenses (2026-12-24)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: At the center of the months-long confusion was SpaceX's distinction between its",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: At the center of the months-long confusion was SpaceX's distinction between its civilian Starlink satellite internet and the U.S. military's Starshield satellites. SpaceX said \"government-owned Starshield satellites\" are the backbone of the",
+      "source": "Axios — SpaceX admits to throttling Ukraine's Starlink, hampering its defenses (2026-12-24)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: SpaceX said it learned in mid-October that Ukraine's Starlink plan could be used",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: SpaceX said it learned in mid-October that Ukraine's Starlink plan could be used for drone warfare, which did \"not conform to the terms of the contract,\" prompting the speed restriction. \"To prevent misuse, SpaceX changed the speed of all S",
+      "source": "Axios — SpaceX admits to throttling Ukraine's Starlink, hampering its defenses (2026-12-24)",
+      "tags": [
+        "Axios专栏",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-24T15:10:44+00:00"
+}
