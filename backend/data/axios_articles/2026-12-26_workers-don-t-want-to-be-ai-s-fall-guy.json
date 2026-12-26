@@ -1,0 +1,59 @@
+{
+  "title": "Workers don't want to be AI's fall guy",
+  "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+  "pub_date": "2026-12-26",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Workers don't want to be AI's fall guy (2026-12-26)",
+  "body": "White-collar workers' fears about being replaced by AI are dying down, but they're worried about a new aspect of the transformation: When an AI agent messes up, who gets the blame ? Why it matters: Employee anxiety over AI use is stalling corporate transformations, and this is yet another roadblock preventing them from comfortably going all-in on the tech. By the numbers: Discussion about job replacement at the hands of AI among white-collar workers fell by 47.4% from Q2 to Q3 in 2026, according to previously unpublished data from The Know , an AI-powered engine that scans social media and online forums to help executives understand stakeholder sentiment, shared with Axios. Over the same period, their conversation about accountability for AI agent failures rose by 40.6%. Selena Strandberg, founder and CEO of The Know, said the shift in employee sentiment coincided with the panic over the Hugging Face hack by OpenAI agents. Between the lines: While workers might be using AI enough now to discuss its capabilities, it's not a great sign for its sustained uptake. Both trends highlight a serious level of disillusionment with what workers think AI can actually do. Their current vibe? It's not good enough to fully replace them in their jobs, but its mistakes could be bad enough to cost them one when they use it. What's next: CTOs need to sharpen their guardrails and spell them out. That means clearer rules on what information should and shouldn't be given to AI agents as well as making sure every agent has a human owner, according to Strandberg. \"I see this sort of shift as an opportunity to implement more governance and communicate it,\" she told Axios. The bottom line: Employees are willing to give AI a shot, but they need clear rules about what happens when something goes wrong to feel truly comfortable using it. 📈 If you're a CTO or on a CTO's team: Ask to join Isabelle's weekly Axios CTO newsletter, launching Jan. 30.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: Employee anxiety over AI use is stalling corporate transformations, and this is",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: Employee anxiety over AI use is stalling corporate transformations, and this is yet another roadblock preventing them from comfortably going all-in on the tech. By the numbers: Discussion about job replacement at the hands of AI among white",
+      "source": "Axios — Workers don't want to be AI's fall guy (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: While workers might be using AI enough now to discuss its capabilities, it's not",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: While workers might be using AI enough now to discuss its capabilities, it's not a great sign for its sustained uptake. Both trends highlight a serious level of disillusionment with what workers think AI can actually do. Their current vibe?",
+      "source": "Axios — Workers don't want to be AI's fall guy (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Employees are willing to give AI a shot, but they need clear rules about what ha",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Employees are willing to give AI a shot, but they need clear rules about what happens when something goes wrong to feel truly comfortable using it. 📈 If you're a CTO or on a CTO's team: Ask to join Isabelle's weekly Axios CTO newsletter, la",
+      "source": "Axios — Workers don't want to be AI's fall guy (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-26T14:30:49+00:00"
+}

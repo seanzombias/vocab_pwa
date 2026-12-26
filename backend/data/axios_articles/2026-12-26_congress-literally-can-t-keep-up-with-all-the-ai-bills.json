@@ -1,0 +1,72 @@
+{
+  "title": "Congress \"literally can't keep up\" with all the AI bills",
+  "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+  "pub_date": "2026-12-26",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Congress \"literally can't keep up\" with all the AI bills (2026-12-26)",
+  "body": "AI has generated such an \"explosion\" of bills on Capitol Hill that Congress will need to drastically ramp up its hiring just to keep pace, Axios has learned. Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental questions about how the institution functions. \"We're going to dramatically increase the number of folks we have in the Office of [Legislative] Counsel,\" incoming House Administration Committee chair Joe Morelle (D-N.Y.) told Axios. \"They literally can't keep up with the explosion of ideas.\" By the numbers: The number of bills introduced in Congress has skyrocketed in recent years, from just under 9,000 during from 2017 to 2018 to more than 13,500 from 2025 to 2026, according to the Library of Congress. \"Think about the ease now with which you can draft bills by just going into Claude or to ChatGPT and saying, 'Draft me a bill that does the following things,'\" Morelle said. He said those AI-generated bills are also more likely to have errors that need to be addressed: \"Sometimes they'll forget to refer to sections of law or mis-number statute numbers. So you've got to go through them.\" Data: Congress.gov; Chart: Andrew Solender/Axios State of play: Congress was initially a slow adopter of AI. The House's Chief Administrative Officer (CAO) set strict limits on ChatGPT use in 2023, then banned Microsoft Copilot in 2024 and Chinese chatbot DeepSeek the following year. But last September, the CAO authorized Copilot and bought 6,000 licenses for staffers. Lawmakers and staff use chatbots for advice, research and other official functions, as well as for more personal use. What they're saying: \"Humans cannot keep up with AI. ... There are questions that would have taken my staff weeks to answer that AI can answer immediately,\" Rep. Ritchie Torres (D-N.Y.) told Axios. \"It's the single greatest productivity tool,\" he continued. \"I can put all my notes in AI and organize it, it's incredible. I can ask it, 'Hey, what did I say about this topic?' \"I've used it for horse racing handicapping,\" said Sen.-elect Andy Barr (R-Ky.). \"I've used it to research my favorite bourbons. I've used it to create a shopping list for children.\" Sen. Bernie Moreno (R-Ohio.) told Axios he uses AI all the time, often comparing information from various models. The intrigue: OpenAI's latest frontier model, Astra 6.3, is being used to decipher inaudible conversations caught on video. The implications for Congress are immediately apparent . Morelle told Axios he now understands why NFL head coaches often cover their mouths : \"Are we going to now find ourselves in a world in which everybody either has to wear a mask or holds something up when you're having a private conversation?\" One user on X used the tool to attempt a lip-reading of several discussions between lawmakers in the House chamber captured by C-SPAN cameras during the 2023 speaker election. Former Rep. Matt Gaetz (R-Fla.) did not push back on the interpretation of a filmed conversation he had with Rep. Alexandria Ocasio-Cortez (D-N.Y.). This is all in addition to the exploding use of generative AI to create cheap campaign ads, including attack ads with deepfakes of candidates, as Axios has previously reported. Democrats hope to pass federal laws next year requiring, at least, the disclosure of AI use in campaign ads to supersede the current patchwork of state regulations. The bottom line: Torres said he \"can imagine a world 10 years from now\" in which \"somebody asks me, 'Do you know this member of Congress?' and I say, 'No, but my AI agents talk to their AI agents.'\" \"Thousands of letters exchanging hands,\" he said, \"but at the level of AI agents.\" Axios' Stef Kight contributed reporting.",
+  "vocab_count": 4,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: Widespread AI use is forcing congressional administrators to rethink fundamental questions about how the institution functions. \"We're going to dramatically increase the number of folks we have in the Office of [Legislative] Counsel,\" incom",
+      "source": "Axios — Congress \"literally can't keep up\" with all the AI bills (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: OpenAI's latest frontier model, Astra 6.3, is being used to decipher inaudible c",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: OpenAI's latest frontier model, Astra 6.3, is being used to decipher inaudible conversations caught on video. The implications for Congress are immediately apparent . Morelle told Axios he now understands why NFL head coaches often cover th",
+      "source": "Axios — Congress \"literally can't keep up\" with all the AI bills (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Humans cannot keep up with AI. ... There are questions that would have taken my",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Humans cannot keep up with AI. ... There are questions that would have taken my staff weeks to answer that AI can answer immediately,\" Rep. Ritchie Torres (D-N.Y.) told Axios. \"It's the single greatest productivity tool,\" he continued. \"I ",
+      "source": "Axios — Congress \"literally can't keep up\" with all the AI bills (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: Torres said he \"can imagine a world 10 years from now\" in which \"somebody asks m",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: Torres said he \"can imagine a world 10 years from now\" in which \"somebody asks me, 'Do you know this member of Congress?' and I say, 'No, but my AI agents talk to their AI agents.'\" \"Thousands of letters exchanging hands,\" he said, \"but at ",
+      "source": "Axios — Congress \"literally can't keep up\" with all the AI bills (2026-12-26)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-26T14:30:49+00:00"
+}
