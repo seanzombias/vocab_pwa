@@ -1,0 +1,46 @@
+{
+  "title": "How to master AI's five parallel universes",
+  "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+  "pub_date": "2026-12-28",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — How to master AI's five parallel universes (2026-12-28)",
+  "body": "The future of AI, our businesses and maybe America comes down to our capacity to quickly understand the ever-expanding capabilities of this technology — and then, by choice or force, ensure it only does what we humans want it to do. This will be determined by mid-2027. To me, this is the only topic that matters in the months ahead. Everything else seems trivial. Why it matters: A big reason so many in power struggle with how to wrap their heads around this: Every new AI development gets digested differently in five parallel universes — the frontier labs, business, politics, China and ordinary America. Few understand or track more than one or two. So when a new model/feature is released, or potential AI threat identified, something like this unfolds: Frontier labs marvel at progress toward recursive self-improvement ( RSI ), and plot how it scrambles the race for model dominance. Businesses appraise whether it will cost, save or make them money, and race to understand when it might benefit them. Politicians think about the regulatory or policymaking implications. All of the above wonder what it means for our AI lead over China and the future of open-source models. The public largely ignores it, or tosses it in the pile of reasons they don't understand or like the technology to begin with. The big picture: I'm struck by how little people understand AI — much less new developments — outside their specific universe. And how readily some of the most powerful CEOs, Trump officials and U.S. senators admit their very limited, obscured view. It starts with a speed problem. This summer, we hit post-processable velocity , where AI advancements outpaced humans' ability to follow and keep up. It worsened with a comprehension problem. About two months ago, we hit post-comprehensible AI , where model advancements hit esoteric areas like complex math and physics few people understand — even if they had time to process it, which they don't. The only way to find workable solutions to get AI right is to understand not just the speed and comprehension dynamics, but also how to think about each significant shift through the five universes. So how do master these universes? A top U.S. senator asked us: How can he better understand AI so he can regulate it smartly? My answer is the same one I would tell a fellow CEO: Start with real-time understanding of the models. You need a truly sophisticated AI super-user to tutor you on weekly developments and how to think about the changes for your specific work. Then you need to watch the latest models in action. I'm convinced I understand this technology better than most because I'm putting it into practice every day at work. That allows me to see vividly how much better the models are getting at different aspects of my job. Short of this, AI would feel very academic and distant. How to get started today: Pick one thing you want built that can be routinely improved just so you can see it in action. Next, build a briefing about AI tailored to your job but pulling in the different universes. Behind the scenes: My conversations with people about AI in San Francisco are wildly different from those in the C-suites of New York, which are wildly different from those in congressional offices in Washington, which are wildly different from my conversations with friends. The Labs (Anthropic, OpenAI, Google, Meta, SpaceXSI). Those working on frontier AI tend to see new developments (even spooky ones) with the giddy excitement of a scientist creating a new species. Some (whistleblowers and doomers you read about) see them as evidence of their nightmares coming true. But insiders are all about the capabilities race. They live in a world few outside S.F. could possibly grasp. The Businesses. This group is scrambling to figure out how to use the technology to make more money or cut costs/time. CEOs and boards feel a bit screwed, forced to spend unbudgeted money to prevent cyberattacks that the labs enabled. At the same time, companies are struggling to implement AI fast enough to ward off startups and competitors. The Politicians. They're way behind the business leaders and labs. Most elected officials know little about AI and are racing to catch up. Few use it themselves or in their offices. They know it'll be the dominant topic of 2027, but feel blind to what they could or should do. They assume that come January, cyber threats + job threats will force AI into their daily conversations and legislative flow. The Public. Most still use it for search or basic queries. PNC identified an AI subscription payment for just 6% of the households in its data. Most see little upside or utility at work beyond sending emails or putting together a better presentation. The advancements that labs find mesmerizing, the average Joe finds mystifying or menacing. China. This should probably be first since the entire reason for the hands-off, foot-on-the-gas, no-limits approach to AI stems from fear China will catch or beat us. This is the reason Trump and the labs claim they can't slow down. We assume we have a six- or 12-month lead. That appears to be true. And we assume China would want to catch us on frontier AI capabilities they might not be able to fully control. That seems dubious, given they care more about full, predictable state control than anything else. The bottom line: In 2027, if you want to up your AI understanding, you need to peer deep into all five of these universes.",
+  "vocab_count": 2,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: A big reason so many in power struggle with how to wrap their heads around this:",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: A big reason so many in power struggle with how to wrap their heads around this: Every new AI development gets digested differently in five parallel universes — the frontier labs, business, politics, China and ordinary America. Few understa",
+      "source": "Axios — How to master AI's five parallel universes (2026-12-28)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: In 2027, if you want to up your AI understanding, you need to peer deep into all",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: In 2027, if you want to up your AI understanding, you need to peer deep into all five of these universes.",
+      "source": "Axios — How to master AI's five parallel universes (2026-12-28)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-28T18:15:30+00:00"
+}
