@@ -1,0 +1,111 @@
+{
+  "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+  "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "pub_date": "2026-12-29",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+  "body": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers. Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how. Driving the news: Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions after the discovery of undisclosed data-tracking software. The company has since disabled the tool, but not before starting an uproar among some of the most high-profile thought leaders in the tech and cybersecurity industries. \"Trust. Earned in drips. Lost in buckets,\" CrowdStrike CEO George Kurtz posted on X Monday. \"That's one big bucket.\" What they're saying: Addy Osmani, a member of the technical staff at Anthropic, said on X that the tool was \"a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude.\" \"I've asked that we hold a higher bar in the future,\" Osmani added . \"Genuinely care about developers having a good experience with us.\" In a post Monday, Anthropic acknowledged it ran the test software on \"fewer than 10% of Free, Pro, Max and Ultra accounts\" running on desktop apps between Dec. 15 and Dec. 27. The company said the test wasn't run on Team or Enterprise accounts. Anthropic also said the code was shipped more widely \"than the test required\" and it \"could have allowed for access to data that we did not collect.\" Zoom in: An Axios review of the code on Claude's Mac and Windows apps over the weekend found that the data-tracking software, called Umber Finch, gave Anthropic the ability to remotely check everything from a computer's security settings to whether someone was actively using it. The tool could find a computer's unique ID, determine if a screen was locked and check whether its hard drive was encrypted. It could also check antivirus settings on Windows PCs. The software could also count how many times someone pressed a key — as well as when they clicked, scrolled or moved their mouse inside Claude over a five-second period. Anthropic could run these checks without requiring a software update to the app, and Axios couldn't find a way for users to opt out. Anthropic's privacy policy broadly describes collecting device information and preventing fraud, but it doesn't appear to disclose these checks. Yes, but: Axios could not determine whose computers Anthropic checked, what information the company received or how much of that information it retained. Osmani said the tool \"didn't read your chats.\" Axios confirmed that the tool has been removed from the latest versions of both apps. Anthropic said it is deleting any data that was collected as part of this test. Between the lines: This is the second time this year that Anthropic has pulled undisclosed tracking software from its products following public backlash. A similar experiment in July focused on identifying people accessing Claude from China or via proxies associated with Chinese AI labs. The big picture: Anthropic's efforts to prevent misuse are becoming a growing source of friction with developers and security researchers. Cyber defenders and cryptographers have pushed back against new safeguards that restrict their research on Anthropic's most advanced models. AI safety researchers have also reportedly been wary of using the company's new Opus 5.6 model after Anthropic said it would block certain AI model research. The intrigue: Corporate America has also been at odds over Anthropic's approach to monitoring users' activities. Several major companies reportedly refused the use of Mythos and other advanced models over regulatory and data privacy concerns — prompting Anthropic to adopt new privacy protections last month. Go deeper: What happens to the secrets you share with AI",
+  "vocab_count": 7,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: AI companies are gaining unprecedented access to their customers' computers righ",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how.",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: Security leaders, developers and power users are voicing outrage and canceling C",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions after the discovery of undisclosed data-tracking software. The company has since disabled the tool, but not before starting an uproar among ",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Zoom in",
+      "phrase": "Zoom in: An Axios review of the code on Claude's Mac and Windows apps over the weekend fo",
+      "meaning": "Axios 专栏固定用语：Zoom in",
+      "sentence": "Zoom in: An Axios review of the code on Claude's Mac and Windows apps over the weekend found that the data-tracking software, called Umber Finch, gave Anthropic the ability to remotely check everything from a computer's security settings to whether ",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The intrigue",
+      "phrase": "The intrigue: Corporate America has also been at odds over Anthropic's approach to monitoring",
+      "meaning": "Axios 专栏固定用语：The intrigue",
+      "sentence": "The intrigue: Corporate America has also been at odds over Anthropic's approach to monitoring users' activities. Several major companies reportedly refused the use of Mythos and other advanced models over regulatory and data privacy concerns — prompting ",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: This is the second time this year that Anthropic has pulled undisclosed tracking",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: This is the second time this year that Anthropic has pulled undisclosed tracking software from its products following public backlash. A similar experiment in July focused on identifying people accessing Claude from China or via proxies ass",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: Addy Osmani, a member of the technical staff at Anthropic, said on X that the to",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: Addy Osmani, a member of the technical staff at Anthropic, said on X that the tool was \"a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude.\" \"I've asked that we hold a higher bar in ",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Go deeper",
+      "phrase": "Go deeper: What happens to the secrets you share with AI",
+      "meaning": "Axios 专栏固定用语：Go deeper",
+      "sentence": "Go deeper: What happens to the secrets you share with AI",
+      "source": "Axios — Claude users are canceling in fury over Anthropic's hidden tracking tool (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-29T16:02:54+00:00"
+}

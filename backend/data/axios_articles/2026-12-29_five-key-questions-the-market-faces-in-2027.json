@@ -1,0 +1,59 @@
+{
+  "title": "Five key questions the market faces in 2027",
+  "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
+  "pub_date": "2026-12-29",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — Five key questions the market faces in 2027 (2026-12-29)",
+  "body": "Illustration: Sarah Grillo/Axios Stocks endured a wobbly 2026 as uncertainty crept into the AI trade. The big picture: Plenty of unanswered questions await next year. Here are five of the biggest ones: 1. Can the AI investment boom continue? Data: U.S. Bureau of Economic Analysis. FRED ; Chart: Matt Phillips/Axios Tech investment has ballooned to more than 5% of GDP, with money pouring into data centers, servers, power and everything else needed to rev them up. Will the gravy train keep rolling? The consensus among Wall Street analysts is a qualified yes. Analysts expect $1.4 trillion in capital expenditures next year, from Amazon, Alphabet, Oracle, Microsoft, Meta and SpaceX, with that number expected to rise to $1.55 trillion in 2028, according to Barclays. While stunning, those figures also represent an expected slowdown from the roughly 100% surge in spending this year to growth of about 65% next year and just 12% in 2028. A slowdown might seem beside the point in the face of such massive numbers, but markets can have outsize reactions when key trend lines move from vertical toward more sustainable trajectories. 2. Can AI investment deliver profits? We still don't know if these investments will be profitable. True, revenue growth for these giant investors has been impressive, but it's been nowhere near the scale of the expenditures they've made building out a fleet of data centers. Case in point: These companies have done a 180 from being cash-generating machines to becoming cash-burning giants. See Oracle's most recent earnings report that showed the company posting negative $24 billion in quarterly free cash flow. Data: FactSet; Chart: Matt Phillips/Axios And it's not just Oracle: Nearly all the big AI spenders — save Microsoft — have experienced a somewhat similar swing in their cash accounts . As a result, they've had to go to Wall Street to raise money. Friction point: Their conversations with investors and the terms on offer will both get tougher. 3. Can Wall Street continue to finance the boom? Wall Street has sold record amounts of corporate debt, supercharged by AI borrowing. Data: Goldman Sachs; Chart: Matt Phillips/Axios; Note: Hyperscalers include Amazon, Alphabet, Meta, Microsoft, Oracle. And in the stock market, record amounts have been raised, led by the SpaceX and Anthropic IPOs. Goldman analysts expect net stock issuance in 2027 — including big slugs of shares set to hit the market after the expiration of lockups from the 2026 IPOs — to reach its highest level since 2000. One might raise an eyebrow or two at the mention of 2000. It was March 2000 when the dot-com market began to buckle under the weight of new issuance combined with a series of rate hikes from Alan Greenspan's Federal Reserve. 4. Can the market handle higher interest rates? Data: FactSet; Chart: Matt Phillips/Axios The Federal Reserve has been sounding increasingly hawkish, pushing up expectations for two more interest rate hikes in early 2027. But this need not be the death knell for the bull market. What to watch: It all depends largely on the speed and sharpness of the Fed hikes that are eventually needed. The market tends to digest sudden, sharp and significant changes in monetary policy particularly poorly. And, by the way, so does the economy. 5. Can consumers keep spending? The U.S. economy continues to run not just on compute , but also on consume ( or consumers ), And despite persistently sour sentiment, consumption and retail activity have been surprisingly strong over the last year. Data: FactSet; Chart: Matt Phillips/Axios What they're saying: \"American consumers should never be counted out for their propensity to spend,\" Thomas Simons, a Jefferies economist, wrote after a solid November report on retail sales. Yes, but: As always, there are some reasons for concern. The housing market — a key driver of many large-ticket consumer items — seems fairly dead in the water. And lower-income Americans have been under considerable pressure over the last year. (Though falling gasoline prices should ease that a bit.) Wealthier Americans, on the other hand, have recently been exposed to sharp swings in the stock market and could cut back on spending. Between the lines: There's something slightly illusory about treating all of the issues we've detailed above as distinct questions the market must face one by one. In fact, they're all closely related. For instance, the economic impulse from the AI boom continues to carom through the economy like a cue ball. It has nudged inflation higher, pushed the Fed's expected pace of rate hikes upward and triggered stock market volatility that can, in turn, move the needle on consumer spending. (Such chain reactions can run in other directions, too.) The bottom line: So far, the strength of the AI boom has helped keep the market and the economy up. But should things suddenly shift, the intertwined nature of the current boom could make for a messier downturn than might be expected from a garden-variety business cycle.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: There's something slightly illusory about treating all of the issues we've detai",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: There's something slightly illusory about treating all of the issues we've detailed above as distinct questions the market must face one by one. In fact, they're all closely related. For instance, the economic impulse from the AI boom conti",
+      "source": "Axios — Five key questions the market faces in 2027 (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"American consumers should never be counted out for their propensity to spend,\"",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"American consumers should never be counted out for their propensity to spend,\" Thomas Simons, a Jefferies economist, wrote after a solid November report on retail sales. Yes, but: As always, there are some reasons for concern. The housing ",
+      "source": "Axios — Five key questions the market faces in 2027 (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: So far, the strength of the AI boom has helped keep the market and the economy u",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: So far, the strength of the AI boom has helped keep the market and the economy up. But should things suddenly shift, the intertwined nature of the current boom could make for a messier downturn than might be expected from a garden-variety b",
+      "source": "Axios — Five key questions the market faces in 2027 (2026-12-29)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-29T16:02:54+00:00"
+}
