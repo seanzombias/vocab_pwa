@@ -1,0 +1,59 @@
+{
+  "title": "AI's road to new medical cures",
+  "url": "https://www.axios.com/2026/12/31/ai-medical-cures-discovery-research",
+  "pub_date": "2026-12-31",
+  "topics": [
+    "llm",
+    "tech"
+  ],
+  "tags": [
+    "AI",
+    "LLM",
+    "tech"
+  ],
+  "source": "Axios — AI's road to new medical cures (2026-12-31)",
+  "body": "One of the biggest hopes for AI is that it will lead to new medical cures — and tech firms and researchers have been working hard this year to try to make the optimistic predictions a reality. Why it matters: There's not a lot of evidence yet — but the potential is strong enough to provide a hopeful balance to the stories of rogue agents and grim warnings from AI leaders that have dominated much of the news this year. Driving the news: There has been some real progress where AI has helped in specific ways. It's speeding up drug development , for example, and easing bottlenecks in recruiting patients and designing clinical trials that can test more experimental treatments. Scientists at places like Memorial Sloan Kettering Cancer Center are using AI to research new treatments like designing better proteins to target cancer cells. And Anthropic recently released a collection of AI-generated theories about possible new medical research targets. Tech leaders say that's just the beginning. \"This really can make the world a better place … It is going to invent new drugs and molecules, and it really is going to solve health care,\" Microsoft AI CEO Mustafa Suleyman said on The Axios Show . Bill Gates told Axios' Ina Fried that AI has strengthened his chances of eradicating malaria by a factor of five. Reality check: The dramatic breakthroughs haven't happened yet. Malaria is still here. Finding new cures isn't like solving a math problem — you still need humans to do the actual research. The Anthropic announcement got a mostly muted response from medical researchers. Stephen Fried, an associate professor of chemistry at Johns Hopkins University who's working on some of the Anthropic theories, told Axios' Adriel Bettelheim that \"The only real test is to do the experiment.\" One fear is that hundreds or thousands of agents could be unleashed on a scientific project and effectively take humans out of the loop , or limit their ability to spot flawed assumptions or intervene.",
+  "vocab_count": 3,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: There's not a lot of evidence yet — but the potential is strong enough to provid",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: There's not a lot of evidence yet — but the potential is strong enough to provide a hopeful balance to the stories of rogue agents and grim warnings from AI leaders that have dominated much of the news this year.",
+      "source": "Axios — AI's road to new medical cures (2026-12-31)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Driving the news",
+      "phrase": "Driving the news: There has been some real progress where AI has helped in specific ways. It's spe",
+      "meaning": "Axios 专栏固定用语：Driving the news",
+      "sentence": "Driving the news: There has been some real progress where AI has helped in specific ways. It's speeding up drug development , for example, and easing bottlenecks in recruiting patients and designing clinical trials that can test more experimental treatments.",
+      "source": "Axios — AI's road to new medical cures (2026-12-31)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    },
+    {
+      "word": "Reality check",
+      "phrase": "Reality check: The dramatic breakthroughs haven't happened yet. Malaria is still here. Finding",
+      "meaning": "Axios 专栏固定用语：Reality check",
+      "sentence": "Reality check: The dramatic breakthroughs haven't happened yet. Malaria is still here. Finding new cures isn't like solving a math problem — you still need humans to do the actual research. The Anthropic announcement got a mostly muted response from medic",
+      "source": "Axios — AI's road to new medical cures (2026-12-31)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM",
+        "tech"
+      ]
+    }
+  ],
+  "fetched_at": "2026-12-31T15:50:37+00:00"
+}
