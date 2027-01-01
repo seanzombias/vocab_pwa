@@ -1,0 +1,66 @@
+{
+  "title": "Sick people face stress test from Medicaid work rules",
+  "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+  "pub_date": "2027-01-01",
+  "topics": [
+    "llm"
+  ],
+  "tags": [
+    "AI",
+    "LLM"
+  ],
+  "source": "Axios — Sick people face stress test from Medicaid work rules (2027-01-01)",
+  "body": "People with serious medical conditions could get tripped up by the new Medicaid work requirements that take effect on Friday and lose coverage, with state programs winging it through legal uncertainty and a lack of detailed federal guidance. Why it matters: The law is supposed to let sick people off the hook from performing at least 80 hours per month of work or other qualifying activities. But patient advocates are warning that plenty of sick people won't get exemptions. A patchwork of standards could mean someone with arthritis or autism qualifies for an exemption in one state, but not another. State of play: There are now two significant court rulings against the Trump administration. On Dec. 28, a federal court shot down a part of the federal rules that would have required people to prove they were too sick to work, along with other provisions including a limit on how often people could \"self-attest\" that their condition makes them unable to work. And in a ruling on a separate lawsuit in October, a federal judge also threw out the rule on needing to prove a medical disability. The Trump administration appealed that ruling this month. It's not saying whether it plans to appeal the latest ruling. But there still are still gray areas in legally defining how severe someone's illness or disability has to be. And that's before you get to the different implementation scenarios. More than half of the states are pausing the enforcement of the law — while still going through the motions of implementing it — while others are moving full speed ahead. What they're saying: \"Almost everything will vary by state,\" said Jennifer Snow, national director for government relations and policy at the National Alliance on Mental Illness. \"No [court] decision is going to solve all of the confusion that this rule has caused,\" said Lucy Dagneau, senior director for state and local campaigns at the American Cancer Society Cancer Action Network. How it works: Under the so-called \"medical frailty\" exemption , the law exempts people who: Are blind or disabled. Have a substance use disorder. Have a disabling mental health condition. Have a physical, intellectual, or developmental disability that keeps them from performing one or more activities of daily living. Have a serious or complex medical condition. The problem is how to decide who qualifies. And that's where advocates are worried that people who can't really work — or can't document that they're too sick to work — will get turned down for an exemption and lose their Medicaid. States are supposed to determine who's eligible for the exemptions rather than making people apply, so they're developing diagnostic \"code lists\" to help them flag people with certain conditions. But they're not all using the same code lists, according to experts who are studying the implementation. Between the lines: Some medical conditions may seem manageable until they aren't. Someone with rheumatoid arthritis may be stable, until their medication stops working and they have to switch to something else. \"Switching to another drug might make you unable to get out of bed in the morning,\" said Melissa Horn, director of state legislative affairs at the Arthritis Foundation. Someone with autism would only qualify under the developmental disability exception if they can't perform one of the activities of daily living, like eating, bathing or dressing. But some people with autism can perform those activities and still need in-person support to do a job — a need that isn't captured by the law, according to Greg Robinson, director of public policy for the Autistic Self Advocacy Network. Documenting these conditions could involve physicians' records and insurance claims, potentially requiring sick people to obtain proof from their doctor (if they have one). Robinson said someone with autism who has trouble organizing paperwork or talking to Medicaid offices may not get accepted for an exemption in the first place. \"It's easy to think of these things as nuisances, but they could also prevent people from getting into the program at all,\" he said. The other side: In a statement to Axios, the Centers for Medicare and Medicaid Services pointed to a six-month delay it granted states in enforcing work requirements. \"States implementing the hold harmless period must assess whether individuals meet the work requirement or qualify for an exclusion, while suspending denials and disenrollments based solely on failure to meet that requirement,\" CMS said. The agency declined to comment on the Dec. 28 court decision, citing pending litigation. CMS didn't respond to questions about state-by-state discrepancies. The agency also didn't say whether it would issue a list of qualifying medical conditions or publish data on medical frailty determinations. What we're watching: States that have opted for a six-month \"hold harmless\" period still have to implement the work requirements that go into effect on Jan. 1 without actually kicking people out of the program. Thirty-one states have chosen this option, which runs through June. But 12 haven't, and Alaska hasn't made a decision, according to KFF . The law requires 44 states and the District of Columbia to implement the work requirements, with the rest exempt because they didn't expand Medicaid coverage for adults. Separately, 22 states have applied for a \"good faith\" waiver, which could delay implementation altogether, possibly into 2028, according to KFF. In \"hold harmless\" states, people may still get contacted by Medicaid about whether they're meeting the work requirements or qualify for an exemption. The bottom line: \"That's different from a true delay … This is more like a test run,\" said Snow of the National Alliance on Mental Illness. \"It is not clear to us that individuals are automatically going to be protected or understand what's happening.\"",
+  "vocab_count": 4,
+  "vocab": [
+    {
+      "word": "Why it matters",
+      "phrase": "Why it matters: The law is supposed to let sick people off the hook from performing at least 80",
+      "meaning": "Axios 专栏固定用语：Why it matters",
+      "sentence": "Why it matters: The law is supposed to let sick people off the hook from performing at least 80 hours per month of work or other qualifying activities. But patient advocates are warning that plenty of sick people won't get exemptions. A patchwork of standa",
+      "source": "Axios — Sick people face stress test from Medicaid work rules (2027-01-01)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "word": "Between the lines",
+      "phrase": "Between the lines: Some medical conditions may seem manageable until they aren't. Someone with rheu",
+      "meaning": "Axios 专栏固定用语：Between the lines",
+      "sentence": "Between the lines: Some medical conditions may seem manageable until they aren't. Someone with rheumatoid arthritis may be stable, until their medication stops working and they have to switch to something else. \"Switching to another drug might make you unable",
+      "source": "Axios — Sick people face stress test from Medicaid work rules (2027-01-01)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "word": "What they're saying",
+      "phrase": "What they're saying: \"Almost everything will vary by state,\" said Jennifer Snow, national director fo",
+      "meaning": "Axios 专栏固定用语：What they're saying",
+      "sentence": "What they're saying: \"Almost everything will vary by state,\" said Jennifer Snow, national director for government relations and policy at the National Alliance on Mental Illness. \"No [court] decision is going to solve all of the confusion that this rule has cau",
+      "source": "Axios — Sick people face stress test from Medicaid work rules (2027-01-01)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    },
+    {
+      "word": "The bottom line",
+      "phrase": "The bottom line: \"That's different from a true delay … This is more like a test run,\" said Snow o",
+      "meaning": "Axios 专栏固定用语：The bottom line",
+      "sentence": "The bottom line: \"That's different from a true delay … This is more like a test run,\" said Snow of the National Alliance on Mental Illness. \"It is not clear to us that individuals are automatically going to be protected or understand what's happening.\"",
+      "source": "Axios — Sick people face stress test from Medicaid work rules (2027-01-01)",
+      "tags": [
+        "Axios专栏",
+        "AI",
+        "LLM"
+      ]
+    }
+  ],
+  "fetched_at": "2027-01-01T16:10:26+00:00"
+}
